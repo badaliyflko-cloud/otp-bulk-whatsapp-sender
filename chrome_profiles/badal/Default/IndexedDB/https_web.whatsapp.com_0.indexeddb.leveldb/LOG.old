@@ -1,0 +1,1693 @@
+2026/04/15-17:24:33.285 eac Creating DB D:\Programmer\Projects\OTP Bulk Whatsapp Message Sender\chrome_profiles\badal\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/04/15-17:24:33.290 eac Reusing MANIFEST D:\Programmer\Projects\OTP Bulk Whatsapp Message Sender\chrome_profiles\badal\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/15-17:25:05.900 4ddc Level-0 table #5: started
+2026/04/15-17:25:05.919 4ddc Level-0 table #5: 1003468 bytes OK
+2026/04/15-17:25:05.920 4ddc Delete type=0 #3
+2026/04/15-17:25:06.206 4ddc Level-0 table #7: started
+2026/04/15-17:25:06.222 4ddc Level-0 table #7: 963630 bytes OK
+2026/04/15-17:25:06.223 4ddc Delete type=0 #4
+2026/04/15-17:25:06.226 4ddc Compacting 1@1 + 1@2 files
+2026/04/15-17:25:06.261 4ddc Generated table #8@1: 23765 keys, 942457 bytes
+2026/04/15-17:25:06.261 4ddc Compacted 1@1 + 1@2 files => 942457 bytes
+2026/04/15-17:25:06.262 4ddc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/15-17:25:06.262 4ddc Delete type=2 #5
+2026/04/15-17:25:06.262 4ddc Delete type=2 #7
+2026/04/15-17:25:09.194 4ddc Level-0 table #10: started
+2026/04/15-17:25:09.211 4ddc Level-0 table #10: 1273190 bytes OK
+2026/04/15-17:25:09.213 4ddc Delete type=0 #6
+2026/04/15-17:25:09.224 4ddc Compacting 1@1 + 1@2 files
+2026/04/15-17:25:09.260 4ddc Generated table #11@1: 31728 keys, 1697173 bytes
+2026/04/15-17:25:09.261 4ddc Compacted 1@1 + 1@2 files => 1697173 bytes
+2026/04/15-17:25:09.262 4ddc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/15-17:25:10.687 4ddc Level-0 table #13: started
+2026/04/15-17:25:10.707 4ddc Level-0 table #13: 1601224 bytes OK
+2026/04/15-17:25:10.709 4ddc Delete type=2 #8
+2026/04/15-17:25:10.709 4ddc Delete type=0 #9
+2026/04/15-17:25:10.709 4ddc Delete type=2 #10
+2026/04/15-17:25:10.712 4ddc Compacting 1@1 + 1@2 files
+2026/04/15-17:25:10.748 4ddc Generated table #14@1: 27302 keys, 2180261 bytes
+2026/04/15-17:25:10.770 4ddc Generated table #15@1: 10857 keys, 786555 bytes
+2026/04/15-17:25:10.770 4ddc Compacted 1@1 + 1@2 files => 2966816 bytes
+2026/04/15-17:25:10.771 4ddc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/15-17:25:10.771 4ddc Delete type=2 #13
+2026/04/15-17:25:12.524 4ddc Level-0 table #17: started
+2026/04/15-17:25:12.573 4ddc Level-0 table #17: 952864 bytes OK
+2026/04/15-17:25:12.582 4ddc Delete type=2 #11
+2026/04/15-17:25:12.582 4ddc Delete type=0 #12
+2026/04/15-17:25:13.024 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:25:13.139 4ddc Generated table #18@1: 33162 keys, 2185642 bytes
+2026/04/15-17:25:13.199 4ddc Generated table #19@1: 14630 keys, 1101707 bytes
+2026/04/15-17:25:13.200 4ddc Compacted 1@1 + 2@2 files => 3287349 bytes
+2026/04/15-17:25:13.200 4ddc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/15-17:25:13.201 4ddc Delete type=2 #14
+2026/04/15-17:25:13.201 4ddc Delete type=2 #15
+2026/04/15-17:25:13.201 4ddc Delete type=2 #17
+2026/04/15-17:25:16.742 4ddc Level-0 table #21: started
+2026/04/15-17:25:17.568 4ddc Level-0 table #21: 1096459 bytes OK
+2026/04/15-17:25:17.569 4ddc Delete type=0 #16
+2026/04/15-17:25:17.580 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:25:17.753 4ddc Generated table #22@1: 37718 keys, 2191123 bytes
+2026/04/15-17:25:17.827 4ddc Generated table #23@1: 25985 keys, 1641833 bytes
+2026/04/15-17:25:17.827 4ddc Compacted 1@1 + 2@2 files => 3832956 bytes
+2026/04/15-17:25:17.834 4ddc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/15-17:25:18.881 eac Level-0 table #25: started
+2026/04/15-17:25:19.283 eac Level-0 table #25: 1068898 bytes OK
+2026/04/15-17:25:19.425 eac Delete type=2 #18
+2026/04/15-17:25:19.425 eac Delete type=2 #19
+2026/04/15-17:25:19.425 eac Delete type=0 #20
+2026/04/15-17:25:19.425 eac Delete type=2 #21
+2026/04/15-17:25:19.933 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:25:20.423 4ddc Generated table #26@1: 38796 keys, 2194089 bytes
+2026/04/15-17:25:20.846 4ddc Generated table #27@1: 35195 keys, 1932800 bytes
+2026/04/15-17:25:20.846 4ddc Compacted 1@1 + 2@2 files => 4126889 bytes
+2026/04/15-17:25:20.977 4ddc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/15-17:25:22.554 4ddc Level-0 table #29: started
+2026/04/15-17:25:22.606 4ddc Level-0 table #29: 1073005 bytes OK
+2026/04/15-17:25:22.607 4ddc Delete type=2 #22
+2026/04/15-17:25:22.608 4ddc Delete type=2 #23
+2026/04/15-17:25:22.608 4ddc Delete type=0 #24
+2026/04/15-17:25:22.608 4ddc Delete type=2 #25
+2026/04/15-17:25:23.565 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:25:23.753 4ddc Generated table #30@1: 53930 keys, 2217224 bytes
+2026/04/15-17:25:23.937 4ddc Generated table #31@1: 30040 keys, 2188640 bytes
+2026/04/15-17:25:23.965 4ddc Generated table #32@1: 23906 keys, 637424 bytes
+2026/04/15-17:25:23.966 4ddc Compacted 1@1 + 2@2 files => 5043288 bytes
+2026/04/15-17:25:23.966 4ddc compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/04/15-17:25:23.967 4ddc Delete type=2 #29
+2026/04/15-17:25:32.099 4ddc Level-0 table #34: started
+2026/04/15-17:25:32.161 4ddc Level-0 table #34: 1192557 bytes OK
+2026/04/15-17:25:32.163 4ddc Delete type=2 #26
+2026/04/15-17:25:32.163 4ddc Delete type=2 #27
+2026/04/15-17:25:32.163 4ddc Delete type=0 #28
+2026/04/15-17:25:32.165 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:25:32.299 4ddc Generated table #35@1: 48549 keys, 2206027 bytes
+2026/04/15-17:25:32.416 4ddc Generated table #36@1: 16174 keys, 2172504 bytes
+2026/04/15-17:25:32.474 4ddc Generated table #37@1: 43556 keys, 1121806 bytes
+2026/04/15-17:25:32.474 4ddc Compacted 1@1 + 3@2 files => 5500337 bytes
+2026/04/15-17:25:32.475 4ddc compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/04/15-17:25:32.476 4ddc Delete type=2 #30
+2026/04/15-17:25:32.476 4ddc Delete type=2 #31
+2026/04/15-17:25:32.476 4ddc Delete type=2 #32
+2026/04/15-17:25:32.476 4ddc Delete type=2 #34
+2026/04/15-17:25:32.596 4ddc Level-0 table #39: started
+2026/04/15-17:25:32.656 4ddc Level-0 table #39: 1230849 bytes OK
+2026/04/15-17:25:32.658 4ddc Delete type=0 #33
+2026/04/15-17:25:32.676 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:25:32.804 4ddc Generated table #40@1: 53054 keys, 2204202 bytes
+2026/04/15-17:25:32.909 4ddc Generated table #41@1: 19074 keys, 2181279 bytes
+2026/04/15-17:25:33.009 4ddc Generated table #42@1: 53315 keys, 1858808 bytes
+2026/04/15-17:25:33.009 4ddc Compacted 1@1 + 3@2 files => 6244289 bytes
+2026/04/15-17:25:33.017 4ddc compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/04/15-17:25:35.134 510 Level-0 table #44: started
+2026/04/15-17:25:35.183 510 Level-0 table #44: 981862 bytes OK
+2026/04/15-17:25:35.185 510 Delete type=2 #35
+2026/04/15-17:25:35.185 510 Delete type=2 #36
+2026/04/15-17:25:35.185 510 Delete type=2 #37
+2026/04/15-17:25:35.185 510 Delete type=0 #38
+2026/04/15-17:25:35.185 510 Delete type=2 #39
+2026/04/15-17:25:35.277 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:25:35.404 4ddc Generated table #45@1: 47091 keys, 2207310 bytes
+2026/04/15-17:25:35.497 4ddc Generated table #46@1: 13794 keys, 2168712 bytes
+2026/04/15-17:25:35.576 4ddc Generated table #47@1: 52922 keys, 1323991 bytes
+2026/04/15-17:25:35.576 4ddc Compacted 1@1 + 3@2 files => 5700013 bytes
+2026/04/15-17:25:35.577 4ddc compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/04/15-17:25:39.449 4ddc Level-0 table #49: started
+2026/04/15-17:25:39.491 4ddc Level-0 table #49: 1110825 bytes OK
+2026/04/15-17:25:39.494 4ddc Delete type=2 #40
+2026/04/15-17:25:39.494 4ddc Delete type=2 #41
+2026/04/15-17:25:39.494 4ddc Delete type=2 #42
+2026/04/15-17:25:39.494 4ddc Delete type=0 #43
+2026/04/15-17:25:39.494 4ddc Delete type=2 #44
+2026/04/15-17:25:39.498 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:25:39.592 4ddc Generated table #50@1: 49012 keys, 2208714 bytes
+2026/04/15-17:25:39.684 4ddc Generated table #51@1: 11863 keys, 2170588 bytes
+2026/04/15-17:25:39.786 4ddc Generated table #52@1: 68019 keys, 1939149 bytes
+2026/04/15-17:25:39.786 4ddc Compacted 1@1 + 3@2 files => 6318451 bytes
+2026/04/15-17:25:39.786 4ddc compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/04/15-17:25:39.787 4ddc Delete type=2 #45
+2026/04/15-17:25:39.787 4ddc Delete type=2 #46
+2026/04/15-17:25:39.787 4ddc Delete type=2 #47
+2026/04/15-17:25:39.787 4ddc Delete type=2 #49
+2026/04/15-17:25:43.139 eac Level-0 table #54: started
+2026/04/15-17:25:43.192 eac Level-0 table #54: 1061970 bytes OK
+2026/04/15-17:25:43.194 eac Delete type=0 #48
+2026/04/15-17:25:43.209 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:25:43.338 4ddc Generated table #55@1: 49505 keys, 2210960 bytes
+2026/04/15-17:25:43.478 4ddc Generated table #56@1: 11939 keys, 2170549 bytes
+2026/04/15-17:25:43.620 4ddc Generated table #57@1: 78845 keys, 2221247 bytes
+2026/04/15-17:25:43.636 4ddc Generated table #58@1: 8463 keys, 294830 bytes
+2026/04/15-17:25:43.636 4ddc Compacted 1@1 + 3@2 files => 6897586 bytes
+2026/04/15-17:25:43.637 4ddc compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/04/15-17:25:43.638 4ddc Delete type=2 #50
+2026/04/15-17:25:43.638 4ddc Delete type=2 #51
+2026/04/15-17:25:43.638 4ddc Delete type=2 #52
+2026/04/15-17:25:43.638 4ddc Delete type=2 #54
+2026/04/15-17:25:52.376 eac Level-0 table #60: started
+2026/04/15-17:25:52.457 eac Level-0 table #60: 1089229 bytes OK
+2026/04/15-17:25:52.471 eac Delete type=0 #53
+2026/04/15-17:25:52.628 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:25:52.801 4ddc Generated table #61@1: 53813 keys, 2213819 bytes
+2026/04/15-17:25:52.923 4ddc Generated table #62@1: 12109 keys, 2172936 bytes
+2026/04/15-17:25:53.086 4ddc Generated table #63@1: 68089 keys, 2209168 bytes
+2026/04/15-17:25:53.141 4ddc Generated table #64@1: 33419 keys, 849420 bytes
+2026/04/15-17:25:53.141 4ddc Compacted 1@1 + 4@2 files => 7445343 bytes
+2026/04/15-17:25:53.142 4ddc compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/04/15-17:25:57.112 4ddc Level-0 table #66: started
+2026/04/15-17:25:57.189 4ddc Level-0 table #66: 1088273 bytes OK
+2026/04/15-17:25:57.204 4ddc Delete type=2 #55
+2026/04/15-17:25:57.204 4ddc Delete type=2 #56
+2026/04/15-17:25:57.204 4ddc Delete type=2 #57
+2026/04/15-17:25:57.204 4ddc Delete type=2 #58
+2026/04/15-17:25:57.204 4ddc Delete type=0 #59
+2026/04/15-17:25:57.204 4ddc Delete type=2 #60
+2026/04/15-17:25:58.017 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:25:58.177 4ddc Generated table #67@1: 53420 keys, 2213082 bytes
+2026/04/15-17:25:58.309 4ddc Generated table #68@1: 13576 keys, 2177757 bytes
+2026/04/15-17:25:58.568 4ddc Generated table #69@1: 60210 keys, 2199067 bytes
+2026/04/15-17:25:58.660 4ddc Generated table #70@1: 50970 keys, 1224906 bytes
+2026/04/15-17:25:58.660 4ddc Compacted 1@1 + 4@2 files => 7814812 bytes
+2026/04/15-17:25:58.661 4ddc compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/04/15-17:25:58.661 4ddc Delete type=2 #61
+2026/04/15-17:25:58.661 4ddc Delete type=2 #62
+2026/04/15-17:25:58.661 4ddc Delete type=2 #63
+2026/04/15-17:25:58.662 4ddc Delete type=2 #64
+2026/04/15-17:25:58.662 4ddc Delete type=2 #66
+2026/04/15-17:26:01.859 4ddc Level-0 table #72: started
+2026/04/15-17:26:01.952 4ddc Level-0 table #72: 1068755 bytes OK
+2026/04/15-17:26:01.967 4ddc Delete type=0 #65
+2026/04/15-17:26:01.973 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:26:02.201 4ddc Generated table #73@1: 53326 keys, 2216270 bytes
+2026/04/15-17:26:02.426 4ddc Generated table #74@1: 13633 keys, 2174709 bytes
+2026/04/15-17:26:02.677 4ddc Generated table #75@1: 52173 keys, 2187344 bytes
+2026/04/15-17:26:02.785 4ddc Generated table #76@1: 78084 keys, 1794244 bytes
+2026/04/15-17:26:02.785 4ddc Compacted 1@1 + 4@2 files => 8372567 bytes
+2026/04/15-17:26:02.786 4ddc compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/04/15-17:26:02.786 4ddc Delete type=2 #67
+2026/04/15-17:26:02.786 4ddc Delete type=2 #68
+2026/04/15-17:26:02.786 4ddc Delete type=2 #69
+2026/04/15-17:26:02.786 4ddc Delete type=2 #70
+2026/04/15-17:26:02.786 4ddc Delete type=2 #72
+2026/04/15-17:26:05.662 4ddc Level-0 table #78: started
+2026/04/15-17:26:05.728 4ddc Level-0 table #78: 1015721 bytes OK
+2026/04/15-17:26:05.730 4ddc Delete type=0 #71
+2026/04/15-17:26:05.731 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:26:05.905 4ddc Generated table #79@1: 53423 keys, 2216190 bytes
+2026/04/15-17:26:05.905 4ddc Level-0 table #81: started
+2026/04/15-17:26:05.926 eac Current memtable full; waiting...
+2026/04/15-17:26:06.004 4ddc Level-0 table #81: 1763020 bytes OK
+2026/04/15-17:26:06.006 4ddc Delete type=0 #77
+2026/04/15-17:26:06.008 4ddc Level-0 table #84: started
+2026/04/15-17:26:06.115 4ddc Level-0 table #84: 1758571 bytes OK
+2026/04/15-17:26:06.117 4ddc Delete type=0 #80
+2026/04/15-17:26:06.129 4ddc Level-0 table #86: started
+2026/04/15-17:26:06.222 4ddc Level-0 table #86: 1841659 bytes OK
+2026/04/15-17:26:06.237 4ddc Delete type=0 #83
+2026/04/15-17:26:06.354 4ddc Generated table #82@1: 14382 keys, 2176609 bytes
+2026/04/15-17:26:06.354 4ddc Level-0 table #88: started
+2026/04/15-17:26:06.454 4ddc Level-0 table #88: 1639103 bytes OK
+2026/04/15-17:26:06.456 4ddc Delete type=0 #85
+2026/04/15-17:26:06.484 4ddc Level-0 table #91: started
+2026/04/15-17:26:06.569 4ddc Level-0 table #91: 1376223 bytes OK
+2026/04/15-17:26:06.570 4ddc Delete type=0 #87
+2026/04/15-17:26:06.802 4ddc Generated table #89@1: 40358 keys, 2177117 bytes
+2026/04/15-17:26:06.856 4ddc Level-0 table #94: started
+2026/04/15-17:26:06.951 4ddc Level-0 table #94: 760872 bytes OK
+2026/04/15-17:26:06.954 4ddc Delete type=0 #90
+2026/04/15-17:26:07.071 eac Current memtable full; waiting...
+2026/04/15-17:26:07.107 4ddc Generated table #92@1: 104379 keys, 2255064 bytes
+2026/04/15-17:26:07.107 4ddc Level-0 table #96: started
+2026/04/15-17:26:07.364 4ddc Level-0 table #96: 735190 bytes OK
+2026/04/15-17:26:07.365 4ddc Delete type=0 #93
+2026/04/15-17:26:07.367 4ddc Level-0 table #99: started
+2026/04/15-17:26:07.404 4ddc Level-0 table #99: 706568 bytes OK
+2026/04/15-17:26:07.418 4ddc Delete type=0 #95
+2026/04/15-17:26:07.422 4ddc Generated table #97@1: 2645 keys, 140472 bytes
+2026/04/15-17:26:07.422 4ddc Compacted 1@1 + 4@2 files => 8965452 bytes
+2026/04/15-17:26:07.432 4ddc compacted to: files[ 8 0 5 0 0 0 0 ]
+2026/04/15-17:26:07.432 4ddc Delete type=2 #73
+2026/04/15-17:26:07.432 4ddc Delete type=2 #74
+2026/04/15-17:26:07.433 4ddc Delete type=2 #75
+2026/04/15-17:26:07.433 4ddc Delete type=2 #76
+2026/04/15-17:26:07.433 4ddc Delete type=2 #78
+2026/04/15-17:26:07.436 4ddc Compacting 8@0 + 0@1 files
+2026/04/15-17:26:07.648 4ddc Generated table #100@0: 53431 keys, 2204638 bytes
+2026/04/15-17:26:07.767 4ddc Generated table #101@0: 833 keys, 2134830 bytes
+2026/04/15-17:26:07.873 4ddc Generated table #102@0: 1249 keys, 2140760 bytes
+2026/04/15-17:26:08.021 4ddc Generated table #103@0: 19215 keys, 2242746 bytes
+2026/04/15-17:26:08.052 4ddc Generated table #104@0: 4917 keys, 371697 bytes
+2026/04/15-17:26:08.053 4ddc Compacted 8@0 + 0@1 files => 9094671 bytes
+2026/04/15-17:26:08.053 4ddc compacted to: files[ 0 5 5 0 0 0 0 ]
+2026/04/15-17:26:08.054 4ddc Delete type=2 #81
+2026/04/15-17:26:08.054 4ddc Delete type=2 #84
+2026/04/15-17:26:08.055 4ddc Delete type=2 #86
+2026/04/15-17:26:08.055 4ddc Delete type=2 #88
+2026/04/15-17:26:08.055 4ddc Delete type=2 #91
+2026/04/15-17:26:08.055 4ddc Delete type=2 #94
+2026/04/15-17:26:08.055 4ddc Delete type=2 #96
+2026/04/15-17:26:08.055 4ddc Delete type=2 #99
+2026/04/15-17:26:08.063 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:26:08.193 4ddc Generated table #105@1: 12994 keys, 2189535 bytes
+2026/04/15-17:26:08.331 4ddc Generated table #106@1: 29030 keys, 2169508 bytes
+2026/04/15-17:26:08.563 4ddc Generated table #107@1: 105733 keys, 2255388 bytes
+2026/04/15-17:26:08.599 4ddc Generated table #108@1: 18900 keys, 512351 bytes
+2026/04/15-17:26:08.600 4ddc Compacted 1@1 + 4@2 files => 7126782 bytes
+2026/04/15-17:26:08.600 4ddc compacted to: files[ 0 4 5 0 0 0 0 ]
+2026/04/15-17:26:08.601 4ddc Delete type=2 #82
+2026/04/15-17:26:08.601 4ddc Delete type=2 #89
+2026/04/15-17:26:08.601 4ddc Delete type=2 #92
+2026/04/15-17:26:08.601 4ddc Delete type=2 #97
+2026/04/15-17:26:08.601 4ddc Delete type=2 #104
+2026/04/15-17:26:08.866 eac Expanding@1 1+2 (2204638+4405725 bytes) to 4+2 (8722974+4405725 bytes)
+2026/04/15-17:26:08.866 eac Compacting 4@1 + 2@2 files
+2026/04/15-17:26:09.009 eac Generated table #109@1: 43909 keys, 2201076 bytes
+2026/04/15-17:26:09.148 eac Generated table #110@1: 29702 keys, 2179919 bytes
+2026/04/15-17:26:09.265 eac Generated table #111@1: 877 keys, 2134696 bytes
+2026/04/15-17:26:09.265 eac Level-0 table #113: started
+2026/04/15-17:26:09.329 eac Level-0 table #113: 876364 bytes OK
+2026/04/15-17:26:09.330 eac Delete type=0 #98
+2026/04/15-17:26:09.457 eac Generated table #114@1: 1217 keys, 2142005 bytes
+2026/04/15-17:26:09.621 eac Generated table #115@1: 10010 keys, 2181209 bytes
+2026/04/15-17:26:09.746 eac Generated table #116@1: 19604 keys, 1936514 bytes
+2026/04/15-17:26:09.747 eac Compacted 4@1 + 2@2 files => 12775419 bytes
+2026/04/15-17:26:09.757 eac compacted to: files[ 1 0 9 0 0 0 0 ]
+2026/04/15-17:26:09.757 eac Delete type=2 #79
+2026/04/15-17:26:09.757 eac Delete type=2 #100
+2026/04/15-17:26:09.757 eac Delete type=2 #101
+2026/04/15-17:26:09.758 eac Delete type=2 #102
+2026/04/15-17:26:09.758 eac Delete type=2 #103
+2026/04/15-17:26:09.758 eac Delete type=2 #105
+2026/04/15-17:26:10.010 4ddc Moved #113 to level-1 876364 bytes OK: files[ 0 1 9 0 0 0 0 ]
+2026/04/15-17:26:10.180 4ddc Compacting 1@1 + 9@2 files
+2026/04/15-17:26:10.362 4ddc Generated table #117@1: 53410 keys, 2216278 bytes
+2026/04/15-17:26:10.486 4ddc Generated table #118@1: 10048 keys, 2146565 bytes
+2026/04/15-17:26:10.610 4ddc Generated table #119@1: 1130 keys, 2135959 bytes
+2026/04/15-17:26:10.741 4ddc Generated table #120@1: 1299 keys, 2138792 bytes
+2026/04/15-17:26:10.887 4ddc Generated table #121@1: 19588 keys, 2236608 bytes
+2026/04/15-17:26:11.777 4ddc Generated table #122@1: 15216 keys, 2207538 bytes
+2026/04/15-17:26:12.573 4ddc Generated table #123@1: 78439 keys, 2221089 bytes
+2026/04/15-17:26:13.362 4ddc Generated table #124@1: 74270 keys, 1690244 bytes
+2026/04/15-17:26:13.362 4ddc Compacted 1@1 + 9@2 files => 16993073 bytes
+2026/04/15-17:26:13.583 4ddc compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/04/15-17:26:15.991 4ddc Level-0 table #126: started
+2026/04/15-17:26:16.557 4ddc Level-0 table #126: 1117393 bytes OK
+2026/04/15-17:26:16.759 4ddc Delete type=2 #106
+2026/04/15-17:26:16.759 4ddc Delete type=2 #107
+2026/04/15-17:26:16.759 4ddc Delete type=2 #108
+2026/04/15-17:26:16.759 4ddc Delete type=2 #109
+2026/04/15-17:26:16.759 4ddc Delete type=2 #110
+2026/04/15-17:26:16.760 4ddc Delete type=2 #111
+2026/04/15-17:26:16.760 4ddc Delete type=0 #112
+2026/04/15-17:26:16.760 4ddc Delete type=2 #113
+2026/04/15-17:26:16.760 4ddc Delete type=2 #114
+2026/04/15-17:26:16.760 4ddc Delete type=2 #115
+2026/04/15-17:26:16.760 4ddc Delete type=2 #116
+2026/04/15-17:26:17.094 eac Compacting 1@1 + 8@2 files
+2026/04/15-17:26:18.070 eac Generated table #127@1: 55077 keys, 2217737 bytes
+2026/04/15-17:26:18.196 eac Generated table #128@1: 10842 keys, 2155505 bytes
+2026/04/15-17:26:18.215 eac Generated table #129@1: 1099 keys, 2135151 bytes
+2026/04/15-17:26:18.236 eac Generated table #130@1: 1275 keys, 2140566 bytes
+2026/04/15-17:26:18.293 eac Generated table #131@1: 18435 keys, 2235253 bytes
+2026/04/15-17:26:18.349 eac Generated table #132@1: 16453 keys, 2210168 bytes
+2026/04/15-17:26:18.424 eac Generated table #133@1: 72829 keys, 2215106 bytes
+2026/04/15-17:26:18.497 eac Generated table #134@1: 83396 keys, 1894823 bytes
+2026/04/15-17:26:18.497 eac Compacted 1@1 + 8@2 files => 17204309 bytes
+2026/04/15-17:26:18.498 eac compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/04/15-17:26:18.498 eac Delete type=2 #117
+2026/04/15-17:26:18.498 eac Delete type=2 #118
+2026/04/15-17:26:18.498 eac Delete type=2 #119
+2026/04/15-17:26:18.498 eac Delete type=2 #120
+2026/04/15-17:26:18.498 eac Delete type=2 #121
+2026/04/15-17:26:18.499 eac Delete type=2 #122
+2026/04/15-17:26:18.499 eac Delete type=2 #123
+2026/04/15-17:26:18.499 eac Delete type=2 #124
+2026/04/15-17:26:18.499 eac Delete type=2 #126
+2026/04/15-17:26:29.292 4ddc Level-0 table #136: started
+2026/04/15-17:26:29.314 4ddc Level-0 table #136: 1096279 bytes OK
+2026/04/15-17:26:29.315 4ddc Delete type=0 #125
+2026/04/15-17:26:29.318 4ddc Compacting 1@1 + 8@2 files
+2026/04/15-17:26:29.380 4ddc Generated table #137@1: 55035 keys, 2220036 bytes
+2026/04/15-17:26:29.407 4ddc Generated table #138@1: 11871 keys, 2152719 bytes
+2026/04/15-17:26:29.428 4ddc Generated table #139@1: 1081 keys, 2135287 bytes
+2026/04/15-17:26:29.450 4ddc Generated table #140@1: 1256 keys, 2139185 bytes
+2026/04/15-17:26:29.495 4ddc Level-0 table #143: started
+2026/04/15-17:26:29.514 4ddc Level-0 table #143: 1636466 bytes OK
+2026/04/15-17:26:29.515 4ddc Delete type=0 #135
+2026/04/15-17:26:29.523 4ddc Generated table #141@1: 18158 keys, 2232679 bytes
+2026/04/15-17:26:29.574 4ddc Generated table #144@1: 17454 keys, 2216504 bytes
+2026/04/15-17:26:29.630 4ddc Generated table #145@1: 59957 keys, 2198165 bytes
+2026/04/15-17:26:29.656 4ddc Level-0 table #148: started
+2026/04/15-17:26:29.676 4ddc Level-0 table #148: 1734701 bytes OK
+2026/04/15-17:26:29.678 4ddc Delete type=0 #142
+2026/04/15-17:26:29.727 4ddc Generated table #146@1: 104372 keys, 2254839 bytes
+2026/04/15-17:26:29.735 4ddc Generated table #149@1: 7224 keys, 266541 bytes
+2026/04/15-17:26:29.735 4ddc Compacted 1@1 + 8@2 files => 17815955 bytes
+2026/04/15-17:26:29.736 4ddc compacted to: files[ 2 0 9 0 0 0 0 ]
+2026/04/15-17:26:29.737 4ddc Compacting 2@0 + 0@1 files
+2026/04/15-17:26:29.764 4ddc Generated table #150@0: 10212 keys, 2150954 bytes
+2026/04/15-17:26:29.786 4ddc Generated table #151@0: 7169 keys, 1206656 bytes
+2026/04/15-17:26:29.786 4ddc Compacted 2@0 + 0@1 files => 3357610 bytes
+2026/04/15-17:26:29.787 4ddc compacted to: files[ 0 2 9 0 0 0 0 ]
+2026/04/15-17:26:29.787 4ddc Delete type=2 #127
+2026/04/15-17:26:29.787 4ddc Delete type=2 #128
+2026/04/15-17:26:29.787 4ddc Delete type=2 #129
+2026/04/15-17:26:29.787 4ddc Delete type=2 #130
+2026/04/15-17:26:29.788 4ddc Delete type=2 #131
+2026/04/15-17:26:29.788 4ddc Delete type=2 #132
+2026/04/15-17:26:29.788 4ddc Delete type=2 #133
+2026/04/15-17:26:29.788 4ddc Delete type=2 #134
+2026/04/15-17:26:29.788 4ddc Delete type=2 #136
+2026/04/15-17:26:29.793 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:26:29.811 4ddc Generated table #152@1: 967 keys, 2134327 bytes
+2026/04/15-17:26:29.821 4ddc Level-0 table #155: started
+2026/04/15-17:26:29.841 4ddc Level-0 table #155: 1487840 bytes OK
+2026/04/15-17:26:29.842 4ddc Delete type=2 #143
+2026/04/15-17:26:29.842 4ddc Delete type=0 #147
+2026/04/15-17:26:29.842 4ddc Delete type=2 #148
+2026/04/15-17:26:29.852 4ddc Generated table #153@1: 1182 keys, 2140452 bytes
+2026/04/15-17:26:29.891 4ddc Generated table #156@1: 12504 keys, 2192523 bytes
+2026/04/15-17:26:29.949 4ddc Generated table #157@1: 22544 keys, 2271746 bytes
+2026/04/15-17:26:29.975 4ddc Generated table #158@1: 7921 keys, 1197765 bytes
+2026/04/15-17:26:29.975 4ddc Compacted 1@1 + 4@2 files => 9936813 bytes
+2026/04/15-17:26:29.976 4ddc compacted to: files[ 1 1 10 0 0 0 0 ]
+2026/04/15-17:26:29.976 4ddc Delete type=2 #139
+2026/04/15-17:26:29.976 4ddc Delete type=2 #140
+2026/04/15-17:26:29.977 4ddc Delete type=2 #141
+2026/04/15-17:26:29.977 4ddc Delete type=2 #144
+2026/04/15-17:26:29.977 4ddc Delete type=2 #151
+2026/04/15-17:26:29.979 4ddc Level-0 table #160: started
+2026/04/15-17:26:29.999 4ddc Level-0 table #160: 1430665 bytes OK
+2026/04/15-17:26:30.000 4ddc Delete type=0 #154
+2026/04/15-17:26:30.003 4ddc Compacting 2@0 + 1@1 files
+2026/04/15-17:26:30.046 4ddc Generated table #161@0: 20029 keys, 2165986 bytes
+2026/04/15-17:26:30.065 4ddc Generated table #162@0: 1241 keys, 2144760 bytes
+2026/04/15-17:26:30.087 4ddc Generated table #163@0: 7313 keys, 766731 bytes
+2026/04/15-17:26:30.087 4ddc Compacted 2@0 + 1@1 files => 5077477 bytes
+2026/04/15-17:26:30.088 4ddc compacted to: files[ 0 3 10 0 0 0 0 ]
+2026/04/15-17:26:30.094 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:26:30.113 4ddc Generated table #164@1: 1193 keys, 2146062 bytes
+2026/04/15-17:26:30.131 4ddc Level-0 table #167: started
+2026/04/15-17:26:30.150 4ddc Level-0 table #167: 1439870 bytes OK
+2026/04/15-17:26:30.151 4ddc Delete type=2 #150
+2026/04/15-17:26:30.151 4ddc Delete type=2 #155
+2026/04/15-17:26:30.151 4ddc Delete type=0 #159
+2026/04/15-17:26:30.151 4ddc Delete type=2 #160
+2026/04/15-17:26:30.173 4ddc Generated table #165@1: 11999 keys, 2183462 bytes
+2026/04/15-17:26:30.241 4ddc Generated table #168@1: 22994 keys, 2272515 bytes
+2026/04/15-17:26:30.260 4ddc Generated table #169@1: 7357 keys, 771175 bytes
+2026/04/15-17:26:30.260 4ddc Compacted 1@1 + 3@2 files => 7373214 bytes
+2026/04/15-17:26:30.261 4ddc compacted to: files[ 1 2 11 0 0 0 0 ]
+2026/04/15-17:26:30.261 4ddc Delete type=2 #153
+2026/04/15-17:26:30.261 4ddc Delete type=2 #156
+2026/04/15-17:26:30.261 4ddc Delete type=2 #157
+2026/04/15-17:26:30.262 4ddc Delete type=2 #163
+2026/04/15-17:26:30.272 510 Compacting 1@0 + 2@1 files
+2026/04/15-17:26:30.313 510 Generated table #170@0: 25149 keys, 2175900 bytes
+2026/04/15-17:26:30.331 510 Generated table #171@0: 1084 keys, 2138281 bytes
+2026/04/15-17:26:30.352 510 Generated table #172@0: 4518 keys, 1428907 bytes
+2026/04/15-17:26:30.352 510 Compacted 1@0 + 2@1 files => 5743088 bytes
+2026/04/15-17:26:30.353 510 compacted to: files[ 0 3 11 0 0 0 0 ]
+2026/04/15-17:26:30.354 510 Delete type=2 #161
+2026/04/15-17:26:30.354 510 Delete type=2 #162
+2026/04/15-17:26:30.354 510 Delete type=2 #167
+2026/04/15-17:26:30.357 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:26:30.424 4ddc Generated table #173@1: 57239 keys, 2222653 bytes
+2026/04/15-17:26:30.474 4ddc Generated table #174@1: 33699 keys, 2188633 bytes
+2026/04/15-17:26:30.491 4ddc Generated table #175@1: 995 keys, 2138039 bytes
+2026/04/15-17:26:30.510 4ddc Generated table #176@1: 1087 keys, 2131544 bytes
+2026/04/15-17:26:30.510 4ddc Compacted 1@1 + 3@2 files => 8680869 bytes
+2026/04/15-17:26:30.511 4ddc compacted to: files[ 0 2 12 0 0 0 0 ]
+2026/04/15-17:26:30.526 4ddc Level-0 table #178: started
+2026/04/15-17:26:30.550 4ddc Level-0 table #178: 912335 bytes OK
+2026/04/15-17:26:30.551 4ddc Delete type=0 #166
+2026/04/15-17:26:30.559 4ddc Compacting 1@0 + 2@1 files
+2026/04/15-17:26:30.611 4ddc Generated table #179@0: 55727 keys, 2206301 bytes
+2026/04/15-17:26:30.648 4ddc Generated table #180@0: 6668 keys, 2169365 bytes
+2026/04/15-17:26:30.651 4ddc Generated table #181@0: 18 keys, 448 bytes
+2026/04/15-17:26:30.651 4ddc Compacted 1@0 + 2@1 files => 4376114 bytes
+2026/04/15-17:26:30.652 4ddc compacted to: files[ 0 3 12 0 0 0 0 ]
+2026/04/15-17:26:30.665 4ddc Compacting 1@1 + 8@2 files
+2026/04/15-17:26:30.686 4ddc Generated table #182@1: 1084 keys, 2134977 bytes
+2026/04/15-17:26:30.709 4ddc Generated table #183@1: 1369 keys, 2147702 bytes
+2026/04/15-17:26:30.729 4ddc Generated table #184@1: 1536 keys, 2143780 bytes
+2026/04/15-17:26:30.771 4ddc Generated table #185@1: 16572 keys, 2209668 bytes
+2026/04/15-17:26:30.832 4ddc Generated table #186@1: 23331 keys, 2272406 bytes
+2026/04/15-17:26:30.874 4ddc Generated table #187@1: 14707 keys, 2206130 bytes
+2026/04/15-17:26:30.941 4ddc Generated table #188@1: 73042 keys, 2214152 bytes
+2026/04/15-17:26:31.024 4ddc Generated table #189@1: 91905 keys, 1983709 bytes
+2026/04/15-17:26:31.025 4ddc Compacted 1@1 + 8@2 files => 17312524 bytes
+2026/04/15-17:26:31.026 4ddc compacted to: files[ 0 2 12 0 0 0 0 ]
+2026/04/15-17:26:31.026 4ddc Delete type=2 #137
+2026/04/15-17:26:31.026 4ddc Delete type=2 #138
+2026/04/15-17:26:31.026 4ddc Delete type=2 #145
+2026/04/15-17:26:31.026 4ddc Delete type=2 #146
+2026/04/15-17:26:31.026 4ddc Delete type=2 #152
+2026/04/15-17:26:31.026 4ddc Delete type=2 #158
+2026/04/15-17:26:31.027 4ddc Delete type=2 #164
+2026/04/15-17:26:31.027 4ddc Delete type=2 #165
+2026/04/15-17:26:31.027 4ddc Delete type=2 #168
+2026/04/15-17:26:31.027 4ddc Delete type=2 #169
+2026/04/15-17:26:31.027 4ddc Delete type=2 #170
+2026/04/15-17:26:31.027 4ddc Delete type=2 #171
+2026/04/15-17:26:31.027 4ddc Delete type=2 #172
+2026/04/15-17:26:31.028 4ddc Delete type=2 #176
+2026/04/15-17:26:31.028 4ddc Delete type=2 #178
+2026/04/15-17:26:31.028 4ddc Delete type=2 #180
+2026/04/15-17:26:31.098 4ddc Level-0 table #191: started
+2026/04/15-17:26:31.115 4ddc Level-0 table #191: 769623 bytes OK
+2026/04/15-17:26:31.116 4ddc Delete type=0 #177
+2026/04/15-17:26:31.120 4ddc Compacting 1@0 + 2@1 files
+2026/04/15-17:26:31.178 4ddc Generated table #192@0: 53100 keys, 2206166 bytes
+2026/04/15-17:26:31.190 4ddc Generated table #193@0: 3351 keys, 441623 bytes
+2026/04/15-17:26:31.194 4ddc Generated table #194@0: 2026 keys, 24393 bytes
+2026/04/15-17:26:31.194 4ddc Compacted 1@0 + 2@1 files => 2672182 bytes
+2026/04/15-17:26:31.194 4ddc compacted to: files[ 0 3 12 0 0 0 0 ]
+2026/04/15-17:26:31.195 4ddc Delete type=2 #179
+2026/04/15-17:26:31.195 4ddc Delete type=2 #181
+2026/04/15-17:26:31.195 4ddc Delete type=2 #191
+2026/04/15-17:26:31.197 4ddc Level-0 table #196: started
+2026/04/15-17:26:31.214 4ddc Level-0 table #196: 712059 bytes OK
+2026/04/15-17:26:31.215 4ddc Delete type=0 #190
+2026/04/15-17:26:31.219 4ddc Compacting 1@0 + 2@1 files
+2026/04/15-17:26:31.294 4ddc Generated table #197@0: 57642 keys, 2210515 bytes
+2026/04/15-17:26:31.322 4ddc Generated table #198@0: 5561 keys, 1046451 bytes
+2026/04/15-17:26:31.322 4ddc Compacted 1@0 + 2@1 files => 3256966 bytes
+2026/04/15-17:26:31.323 4ddc compacted to: files[ 0 3 12 0 0 0 0 ]
+2026/04/15-17:26:31.323 4ddc Delete type=2 #192
+2026/04/15-17:26:31.323 4ddc Delete type=2 #193
+2026/04/15-17:26:31.323 4ddc Delete type=2 #196
+2026/04/15-17:26:31.327 4ddc Compacting 1@1 + 7@2 files
+2026/04/15-17:26:31.333 4ddc Level-0 table #201: started
+2026/04/15-17:26:31.351 4ddc Level-0 table #201: 705932 bytes OK
+2026/04/15-17:26:31.352 4ddc Delete type=0 #195
+2026/04/15-17:26:31.370 4ddc Generated table #199@1: 1091 keys, 2135639 bytes
+2026/04/15-17:26:31.396 4ddc Generated table #202@1: 1311 keys, 2144064 bytes
+2026/04/15-17:26:31.417 4ddc Generated table #203@1: 1211 keys, 2144614 bytes
+2026/04/15-17:26:31.447 4ddc Generated table #204@1: 10685 keys, 2172152 bytes
+2026/04/15-17:26:31.513 4ddc Generated table #205@1: 24154 keys, 2281815 bytes
+2026/04/15-17:26:31.568 4ddc Generated table #206@1: 21765 keys, 2257825 bytes
+2026/04/15-17:26:31.605 4ddc Generated table #207@1: 26993 keys, 2164267 bytes
+2026/04/15-17:26:31.645 4ddc Generated table #208@1: 49973 keys, 1079034 bytes
+2026/04/15-17:26:31.646 4ddc Compacted 1@1 + 7@2 files => 16379410 bytes
+2026/04/15-17:26:31.647 4ddc compacted to: files[ 1 2 13 0 0 0 0 ]
+2026/04/15-17:26:31.649 5370 Compacting 1@0 + 1@1 files
+2026/04/15-17:26:31.724 5370 Generated table #209@0: 62212 keys, 2216645 bytes
+2026/04/15-17:26:31.737 5370 Generated table #210@0: 2233 keys, 597360 bytes
+2026/04/15-17:26:31.738 5370 Compacted 1@0 + 1@1 files => 2814005 bytes
+2026/04/15-17:26:31.738 5370 compacted to: files[ 0 3 13 0 0 0 0 ]
+2026/04/15-17:26:31.739 5370 Delete type=2 #182
+2026/04/15-17:26:31.739 5370 Delete type=2 #183
+2026/04/15-17:26:31.739 5370 Delete type=2 #184
+2026/04/15-17:26:31.739 5370 Delete type=2 #185
+2026/04/15-17:26:31.739 5370 Delete type=2 #186
+2026/04/15-17:26:31.739 5370 Delete type=2 #187
+2026/04/15-17:26:31.739 5370 Delete type=2 #188
+2026/04/15-17:26:31.739 5370 Delete type=2 #198
+2026/04/15-17:26:31.744 5370 Compacting 1@1 + 2@2 files
+2026/04/15-17:26:31.835 5370 Generated table #211@1: 99969 keys, 2250220 bytes
+2026/04/15-17:26:31.837 5370 Generated table #212@1: 1184 keys, 44837 bytes
+2026/04/15-17:26:31.838 5370 Compacted 1@1 + 2@2 files => 2295057 bytes
+2026/04/15-17:26:31.838 5370 compacted to: files[ 0 2 13 0 0 0 0 ]
+2026/04/15-17:26:31.839 5370 Delete type=2 #197
+2026/04/15-17:26:31.840 5370 Delete type=2 #201
+2026/04/15-17:26:31.853 510 Compacting 1@1 + 4@2 files
+2026/04/15-17:26:31.953 510 Generated table #213@1: 45864 keys, 2206749 bytes
+2026/04/15-17:26:32.002 510 Generated table #214@1: 39970 keys, 2197720 bytes
+2026/04/15-17:26:32.016 510 Generated table #215@1: 984 keys, 2139285 bytes
+2026/04/15-17:26:32.032 510 Generated table #216@1: 1084 keys, 2136907 bytes
+2026/04/15-17:26:32.039 510 Generated table #217@1: 397 keys, 730978 bytes
+2026/04/15-17:26:32.039 510 Compacted 1@1 + 4@2 files => 9411639 bytes
+2026/04/15-17:26:32.040 510 compacted to: files[ 0 1 14 0 0 0 0 ]
+2026/04/15-17:26:32.041 510 Delete type=2 #149
+2026/04/15-17:26:32.041 510 Delete type=2 #173
+2026/04/15-17:26:32.041 510 Delete type=2 #174
+2026/04/15-17:26:32.041 510 Delete type=2 #175
+2026/04/15-17:26:32.041 510 Delete type=2 #189
+2026/04/15-17:26:32.041 510 Delete type=2 #194
+2026/04/15-17:26:32.041 510 Delete type=2 #199
+2026/04/15-17:26:32.041 510 Delete type=2 #209
+2026/04/15-17:26:32.124 4ddc Compacting 1@1 + 7@2 files
+2026/04/15-17:26:32.143 4ddc Generated table #218@1: 1134 keys, 2137594 bytes
+2026/04/15-17:26:32.160 4ddc Generated table #219@1: 1034 keys, 2138665 bytes
+2026/04/15-17:26:32.175 4ddc Generated table #220@1: 1399 keys, 2145140 bytes
+2026/04/15-17:26:32.193 4ddc Generated table #221@1: 1682 keys, 2141498 bytes
+2026/04/15-17:26:32.242 4ddc Generated table #222@1: 21213 keys, 2240468 bytes
+2026/04/15-17:26:32.297 4ddc Generated table #223@1: 23112 keys, 2272032 bytes
+2026/04/15-17:26:32.323 4ddc Generated table #224@1: 13261 keys, 1394451 bytes
+2026/04/15-17:26:32.323 4ddc Compacted 1@1 + 7@2 files => 14469848 bytes
+2026/04/15-17:26:32.324 4ddc compacted to: files[ 0 0 14 0 0 0 0 ]
+2026/04/15-17:26:32.324 4ddc Delete type=2 #202
+2026/04/15-17:26:32.324 4ddc Delete type=2 #203
+2026/04/15-17:26:32.324 4ddc Delete type=2 #204
+2026/04/15-17:26:32.324 4ddc Delete type=2 #205
+2026/04/15-17:26:32.324 4ddc Delete type=2 #206
+2026/04/15-17:26:32.324 4ddc Delete type=2 #210
+2026/04/15-17:26:32.324 4ddc Delete type=2 #216
+2026/04/15-17:26:32.325 4ddc Delete type=2 #217
+2026/04/15-17:26:33.224 4ddc Level-0 table #226: started
+2026/04/15-17:26:33.245 4ddc Level-0 table #226: 994067 bytes OK
+2026/04/15-17:26:33.247 4ddc Delete type=0 #200
+2026/04/15-17:26:33.249 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:26:33.274 4ddc Generated table #227@0: 24735 keys, 619873 bytes
+2026/04/15-17:26:33.281 4ddc Generated table #228@0: 6051 keys, 137443 bytes
+2026/04/15-17:26:33.281 4ddc Compacted 1@0 + 0@1 files => 757316 bytes
+2026/04/15-17:26:33.282 4ddc compacted to: files[ 0 2 14 0 0 0 0 ]
+2026/04/15-17:26:33.283 4ddc Delete type=2 #226
+2026/04/15-17:26:33.285 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:26:33.365 4ddc Generated table #229@1: 55134 keys, 2219180 bytes
+2026/04/15-17:26:33.396 4ddc Generated table #230@1: 19592 keys, 2163612 bytes
+2026/04/15-17:26:33.417 4ddc Generated table #231@1: 1131 keys, 2137699 bytes
+2026/04/15-17:26:33.435 4ddc Generated table #232@1: 1018 keys, 2135667 bytes
+2026/04/15-17:26:33.459 4ddc Generated table #233@1: 1289 keys, 2145055 bytes
+2026/04/15-17:26:33.480 4ddc Generated table #234@1: 1282 keys, 2143001 bytes
+2026/04/15-17:26:33.505 4ddc Generated table #235@1: 5755 keys, 2152475 bytes
+2026/04/15-17:26:33.560 4ddc Generated table #236@1: 25689 keys, 2278893 bytes
+2026/04/15-17:26:33.614 4ddc Generated table #237@1: 20836 keys, 2285834 bytes
+2026/04/15-17:26:33.630 4ddc Generated table #238@1: 7975 keys, 709329 bytes
+2026/04/15-17:26:33.630 4ddc Compacted 1@1 + 10@2 files => 20370745 bytes
+2026/04/15-17:26:33.631 4ddc compacted to: files[ 0 1 14 0 0 0 0 ]
+2026/04/15-17:26:33.631 4ddc Delete type=2 #213
+2026/04/15-17:26:33.631 4ddc Delete type=2 #214
+2026/04/15-17:26:33.631 4ddc Delete type=2 #215
+2026/04/15-17:26:33.632 4ddc Delete type=2 #218
+2026/04/15-17:26:33.632 4ddc Delete type=2 #219
+2026/04/15-17:26:33.632 4ddc Delete type=2 #220
+2026/04/15-17:26:33.632 4ddc Delete type=2 #221
+2026/04/15-17:26:33.632 4ddc Delete type=2 #222
+2026/04/15-17:26:33.632 4ddc Delete type=2 #223
+2026/04/15-17:26:33.632 4ddc Delete type=2 #224
+2026/04/15-17:26:33.632 4ddc Delete type=2 #227
+2026/04/15-17:26:33.994 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:26:34.033 4ddc Generated table #239@1: 24195 keys, 2161489 bytes
+2026/04/15-17:26:34.121 4ddc Generated table #240@1: 104576 keys, 2255496 bytes
+2026/04/15-17:26:34.165 4ddc Generated table #241@1: 55390 keys, 1303928 bytes
+2026/04/15-17:26:34.165 4ddc Compacted 1@1 + 4@2 files => 5720913 bytes
+2026/04/15-17:26:34.166 4ddc compacted to: files[ 0 0 13 0 0 0 0 ]
+2026/04/15-17:26:36.380 4ddc Level-0 table #243: started
+2026/04/15-17:26:36.401 4ddc Level-0 table #243: 1035417 bytes OK
+2026/04/15-17:26:36.403 4ddc Delete type=2 #207
+2026/04/15-17:26:36.403 4ddc Delete type=2 #208
+2026/04/15-17:26:36.403 4ddc Delete type=2 #211
+2026/04/15-17:26:36.403 4ddc Delete type=2 #212
+2026/04/15-17:26:36.403 4ddc Delete type=0 #225
+2026/04/15-17:26:36.403 4ddc Delete type=2 #228
+2026/04/15-17:26:36.406 510 Compacting 1@0 + 0@1 files
+2026/04/15-17:26:36.432 510 Generated table #244@0: 21209 keys, 725256 bytes
+2026/04/15-17:26:36.434 510 Generated table #245@0: 1034 keys, 13896 bytes
+2026/04/15-17:26:36.435 510 Compacted 1@0 + 0@1 files => 739152 bytes
+2026/04/15-17:26:36.435 510 compacted to: files[ 0 2 13 0 0 0 0 ]
+2026/04/15-17:26:36.436 510 Delete type=2 #243
+2026/04/15-17:26:36.856 4ddc Compacting 1@1 + 11@2 files
+2026/04/15-17:26:36.919 4ddc Generated table #246@1: 57005 keys, 2219805 bytes
+2026/04/15-17:26:36.949 4ddc Generated table #247@1: 23221 keys, 2170985 bytes
+2026/04/15-17:26:36.965 4ddc Generated table #248@1: 1141 keys, 2139333 bytes
+2026/04/15-17:26:36.979 4ddc Generated table #249@1: 994 keys, 2132671 bytes
+2026/04/15-17:26:36.996 4ddc Generated table #250@1: 1268 keys, 2144890 bytes
+2026/04/15-17:26:37.010 4ddc Generated table #251@1: 1321 keys, 2142824 bytes
+2026/04/15-17:26:37.025 4ddc Generated table #252@1: 1917 keys, 2142930 bytes
+2026/04/15-17:26:37.070 4ddc Generated table #253@1: 25872 keys, 2267501 bytes
+2026/04/15-17:26:37.118 4ddc Generated table #254@1: 23155 keys, 2276873 bytes
+2026/04/15-17:26:37.149 4ddc Generated table #255@1: 13479 keys, 2201889 bytes
+2026/04/15-17:26:37.168 4ddc Generated table #256@1: 21775 keys, 1174013 bytes
+2026/04/15-17:26:37.168 4ddc Compacted 1@1 + 11@2 files => 23013714 bytes
+2026/04/15-17:26:37.169 4ddc compacted to: files[ 0 1 13 0 0 0 0 ]
+2026/04/15-17:26:37.169 4ddc Delete type=2 #229
+2026/04/15-17:26:37.169 4ddc Delete type=2 #230
+2026/04/15-17:26:37.169 4ddc Delete type=2 #231
+2026/04/15-17:26:37.170 4ddc Delete type=2 #232
+2026/04/15-17:26:37.170 4ddc Delete type=2 #233
+2026/04/15-17:26:37.170 4ddc Delete type=2 #234
+2026/04/15-17:26:37.170 4ddc Delete type=2 #235
+2026/04/15-17:26:37.170 4ddc Delete type=2 #236
+2026/04/15-17:26:37.170 4ddc Delete type=2 #237
+2026/04/15-17:26:37.170 4ddc Delete type=2 #238
+2026/04/15-17:26:37.170 4ddc Delete type=2 #239
+2026/04/15-17:26:37.170 4ddc Delete type=2 #244
+2026/04/15-17:26:38.036 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:26:38.110 4ddc Generated table #257@1: 104422 keys, 2255260 bytes
+2026/04/15-17:26:38.153 4ddc Generated table #258@1: 56575 keys, 1331938 bytes
+2026/04/15-17:26:38.153 4ddc Compacted 1@1 + 2@2 files => 3587198 bytes
+2026/04/15-17:26:38.154 4ddc compacted to: files[ 0 0 13 0 0 0 0 ]
+2026/04/15-17:26:38.154 4ddc Delete type=2 #240
+2026/04/15-17:26:38.154 4ddc Delete type=2 #241
+2026/04/15-17:26:38.154 4ddc Delete type=2 #245
+2026/04/15-17:26:42.576 eac Level-0 table #260: started
+2026/04/15-17:26:42.595 eac Level-0 table #260: 1196232 bytes OK
+2026/04/15-17:26:42.596 eac Delete type=0 #242
+2026/04/15-17:26:42.667 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:26:42.691 4ddc Generated table #261@0: 28612 keys, 442678 bytes
+2026/04/15-17:26:42.703 4ddc Generated table #262@0: 13089 keys, 386157 bytes
+2026/04/15-17:26:42.703 4ddc Compacted 1@0 + 0@1 files => 828835 bytes
+2026/04/15-17:26:42.704 4ddc compacted to: files[ 0 2 13 0 0 0 0 ]
+2026/04/15-17:26:42.704 4ddc Delete type=2 #260
+2026/04/15-17:26:42.795 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:26:42.862 4ddc Generated table #263@1: 55533 keys, 2217836 bytes
+2026/04/15-17:26:42.891 4ddc Generated table #264@1: 22187 keys, 2170078 bytes
+2026/04/15-17:26:42.905 4ddc Generated table #265@1: 1142 keys, 2140015 bytes
+2026/04/15-17:26:42.917 4ddc Generated table #266@1: 994 keys, 2132226 bytes
+2026/04/15-17:26:42.934 4ddc Generated table #267@1: 1268 keys, 2145171 bytes
+2026/04/15-17:26:42.950 4ddc Generated table #268@1: 1321 keys, 2141989 bytes
+2026/04/15-17:26:42.965 4ddc Generated table #269@1: 1919 keys, 2143870 bytes
+2026/04/15-17:26:43.008 4ddc Generated table #270@1: 25866 keys, 2267282 bytes
+2026/04/15-17:26:43.049 4ddc Generated table #271@1: 23600 keys, 2269092 bytes
+2026/04/15-17:26:43.080 4ddc Generated table #272@1: 14642 keys, 2210799 bytes
+2026/04/15-17:26:43.082 4ddc Generated table #273@1: 74 keys, 112070 bytes
+2026/04/15-17:26:43.082 4ddc Compacted 1@1 + 10@2 files => 21950428 bytes
+2026/04/15-17:26:43.083 4ddc compacted to: files[ 0 1 14 0 0 0 0 ]
+2026/04/15-17:26:43.084 4ddc Delete type=2 #246
+2026/04/15-17:26:43.084 4ddc Delete type=2 #247
+2026/04/15-17:26:43.084 4ddc Delete type=2 #248
+2026/04/15-17:26:43.084 4ddc Delete type=2 #249
+2026/04/15-17:26:43.084 4ddc Delete type=2 #250
+2026/04/15-17:26:43.084 4ddc Delete type=2 #251
+2026/04/15-17:26:43.084 4ddc Delete type=2 #252
+2026/04/15-17:26:43.084 4ddc Delete type=2 #253
+2026/04/15-17:26:43.085 4ddc Delete type=2 #254
+2026/04/15-17:26:43.085 4ddc Delete type=2 #255
+2026/04/15-17:26:43.085 4ddc Delete type=2 #261
+2026/04/15-17:26:43.562 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:26:43.613 4ddc Generated table #274@1: 64851 keys, 2204934 bytes
+2026/04/15-17:26:43.681 4ddc Generated table #275@1: 103519 keys, 2253069 bytes
+2026/04/15-17:26:43.699 4ddc Generated table #276@1: 27477 keys, 740410 bytes
+2026/04/15-17:26:43.699 4ddc Compacted 1@1 + 3@2 files => 5198413 bytes
+2026/04/15-17:26:43.700 4ddc compacted to: files[ 0 0 14 0 0 0 0 ]
+2026/04/15-17:26:43.700 4ddc Delete type=2 #256
+2026/04/15-17:26:43.700 4ddc Delete type=2 #257
+2026/04/15-17:26:43.700 4ddc Delete type=2 #258
+2026/04/15-17:26:43.700 4ddc Delete type=2 #262
+2026/04/15-17:26:46.578 4ddc Level-0 table #278: started
+2026/04/15-17:26:46.603 4ddc Level-0 table #278: 1152103 bytes OK
+2026/04/15-17:26:46.604 4ddc Delete type=0 #259
+2026/04/15-17:26:46.617 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:26:46.639 4ddc Generated table #279@0: 19325 keys, 553210 bytes
+2026/04/15-17:26:46.645 4ddc Generated table #280@0: 5189 keys, 135284 bytes
+2026/04/15-17:26:46.645 4ddc Compacted 1@0 + 0@1 files => 688494 bytes
+2026/04/15-17:26:46.646 4ddc compacted to: files[ 0 2 14 0 0 0 0 ]
+2026/04/15-17:26:46.647 4ddc Delete type=2 #278
+2026/04/15-17:26:46.826 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:26:46.886 4ddc Generated table #281@1: 62945 keys, 2202638 bytes
+2026/04/15-17:26:46.962 4ddc Generated table #282@1: 103410 keys, 2254152 bytes
+2026/04/15-17:26:46.997 4ddc Generated table #283@1: 34673 keys, 908427 bytes
+2026/04/15-17:26:46.997 4ddc Compacted 1@1 + 3@2 files => 5365217 bytes
+2026/04/15-17:26:46.998 4ddc compacted to: files[ 0 1 14 0 0 0 0 ]
+2026/04/15-17:26:46.999 4ddc Delete type=2 #274
+2026/04/15-17:26:46.999 4ddc Delete type=2 #275
+2026/04/15-17:26:46.999 4ddc Delete type=2 #276
+2026/04/15-17:26:46.999 4ddc Delete type=2 #280
+2026/04/15-17:26:47.371 eac Compacting 1@1 + 10@2 files
+2026/04/15-17:26:47.424 eac Generated table #284@1: 53636 keys, 2213665 bytes
+2026/04/15-17:26:47.460 eac Generated table #285@1: 26437 keys, 2176884 bytes
+2026/04/15-17:26:47.479 eac Generated table #286@1: 1139 keys, 2142266 bytes
+2026/04/15-17:26:47.495 eac Generated table #287@1: 981 keys, 2134587 bytes
+2026/04/15-17:26:47.515 eac Generated table #288@1: 1248 keys, 2144249 bytes
+2026/04/15-17:26:47.536 eac Generated table #289@1: 1350 keys, 2145595 bytes
+2026/04/15-17:26:47.556 eac Generated table #290@1: 1912 keys, 2147728 bytes
+2026/04/15-17:26:47.617 eac Generated table #291@1: 23947 keys, 2254539 bytes
+2026/04/15-17:26:47.677 eac Generated table #292@1: 23161 keys, 2265639 bytes
+2026/04/15-17:26:47.723 eac Generated table #293@1: 17047 keys, 2230959 bytes
+2026/04/15-17:26:47.726 eac Generated table #294@1: 71 keys, 190315 bytes
+2026/04/15-17:26:47.726 eac Compacted 1@1 + 10@2 files => 22046426 bytes
+2026/04/15-17:26:47.727 eac compacted to: files[ 0 0 15 0 0 0 0 ]
+2026/04/15-17:26:52.483 4ddc Level-0 table #296: started
+2026/04/15-17:26:52.505 4ddc Level-0 table #296: 1032195 bytes OK
+2026/04/15-17:26:52.507 4ddc Delete type=2 #263
+2026/04/15-17:26:52.507 4ddc Delete type=2 #264
+2026/04/15-17:26:52.508 4ddc Delete type=2 #265
+2026/04/15-17:26:52.508 4ddc Delete type=2 #266
+2026/04/15-17:26:52.508 4ddc Delete type=2 #267
+2026/04/15-17:26:52.508 4ddc Delete type=2 #268
+2026/04/15-17:26:52.508 4ddc Delete type=2 #269
+2026/04/15-17:26:52.508 4ddc Delete type=2 #270
+2026/04/15-17:26:52.508 4ddc Delete type=2 #271
+2026/04/15-17:26:52.508 4ddc Delete type=2 #272
+2026/04/15-17:26:52.508 4ddc Delete type=0 #277
+2026/04/15-17:26:52.508 4ddc Delete type=2 #279
+2026/04/15-17:26:52.515 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:26:52.532 4ddc Generated table #297@0: 22310 keys, 313616 bytes
+2026/04/15-17:26:52.545 4ddc Generated table #298@0: 13888 keys, 320953 bytes
+2026/04/15-17:26:52.545 4ddc Compacted 1@0 + 0@1 files => 634569 bytes
+2026/04/15-17:26:52.546 4ddc compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/15-17:26:52.546 4ddc Delete type=2 #296
+2026/04/15-17:26:52.840 510 Compacting 1@1 + 10@2 files
+2026/04/15-17:26:52.899 510 Generated table #299@1: 54691 keys, 2218534 bytes
+2026/04/15-17:26:52.925 510 Generated table #300@1: 23095 keys, 2170042 bytes
+2026/04/15-17:26:52.938 510 Generated table #301@1: 1143 keys, 2141042 bytes
+2026/04/15-17:26:52.955 510 Generated table #302@1: 996 keys, 2133089 bytes
+2026/04/15-17:26:52.973 510 Generated table #303@1: 1256 keys, 2145228 bytes
+2026/04/15-17:26:52.988 510 Generated table #304@1: 1338 keys, 2143224 bytes
+2026/04/15-17:26:53.007 510 Generated table #305@1: 1909 keys, 2147095 bytes
+2026/04/15-17:26:53.061 510 Generated table #306@1: 25263 keys, 2262691 bytes
+2026/04/15-17:26:53.115 510 Generated table #307@1: 23489 keys, 2264560 bytes
+2026/04/15-17:26:53.159 510 Generated table #308@1: 15976 keys, 2141250 bytes
+2026/04/15-17:26:53.159 510 Compacted 1@1 + 10@2 files => 21766755 bytes
+2026/04/15-17:26:53.160 510 compacted to: files[ 0 1 15 0 0 0 0 ]
+2026/04/15-17:26:53.161 510 Delete type=2 #284
+2026/04/15-17:26:53.161 510 Delete type=2 #285
+2026/04/15-17:26:53.161 510 Delete type=2 #286
+2026/04/15-17:26:53.161 510 Delete type=2 #287
+2026/04/15-17:26:53.161 510 Delete type=2 #288
+2026/04/15-17:26:53.161 510 Delete type=2 #289
+2026/04/15-17:26:53.161 510 Delete type=2 #290
+2026/04/15-17:26:53.161 510 Delete type=2 #291
+2026/04/15-17:26:53.162 510 Delete type=2 #292
+2026/04/15-17:26:53.162 510 Delete type=2 #293
+2026/04/15-17:26:53.162 510 Delete type=2 #297
+2026/04/15-17:26:53.488 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:26:53.539 4ddc Generated table #309@1: 58849 keys, 2196159 bytes
+2026/04/15-17:26:53.612 4ddc Generated table #310@1: 103380 keys, 2253076 bytes
+2026/04/15-17:26:53.648 4ddc Generated table #311@1: 52677 keys, 1305095 bytes
+2026/04/15-17:26:53.648 4ddc Compacted 1@1 + 3@2 files => 5754330 bytes
+2026/04/15-17:26:53.649 4ddc compacted to: files[ 0 0 15 0 0 0 0 ]
+2026/04/15-17:26:53.649 4ddc Delete type=2 #281
+2026/04/15-17:26:53.650 4ddc Delete type=2 #282
+2026/04/15-17:26:53.650 4ddc Delete type=2 #283
+2026/04/15-17:26:53.650 4ddc Delete type=2 #298
+2026/04/15-17:27:00.043 510 Level-0 table #313: started
+2026/04/15-17:27:00.064 510 Level-0 table #313: 1068824 bytes OK
+2026/04/15-17:27:00.065 510 Delete type=0 #295
+2026/04/15-17:27:01.074 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:27:01.099 4ddc Generated table #314@0: 20561 keys, 378648 bytes
+2026/04/15-17:27:01.110 4ddc Generated table #315@0: 11265 keys, 298313 bytes
+2026/04/15-17:27:01.110 4ddc Compacted 1@0 + 0@1 files => 676961 bytes
+2026/04/15-17:27:01.111 4ddc compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/15-17:27:01.112 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:27:01.162 4ddc Generated table #316@1: 55234 keys, 2192486 bytes
+2026/04/15-17:27:01.227 4ddc Generated table #317@1: 103254 keys, 2252702 bytes
+2026/04/15-17:27:01.274 4ddc Generated table #318@1: 67682 keys, 1649173 bytes
+2026/04/15-17:27:01.274 4ddc Compacted 1@1 + 3@2 files => 6094361 bytes
+2026/04/15-17:27:01.275 4ddc compacted to: files[ 0 1 15 0 0 0 0 ]
+2026/04/15-17:27:01.276 4ddc Delete type=2 #313
+2026/04/15-17:27:02.071 510 Compacting 1@1 + 10@2 files
+2026/04/15-17:27:02.128 510 Generated table #319@1: 54585 keys, 2217225 bytes
+2026/04/15-17:27:02.157 510 Generated table #320@1: 24149 keys, 2172972 bytes
+2026/04/15-17:27:02.176 510 Generated table #321@1: 1136 keys, 2140674 bytes
+2026/04/15-17:27:02.195 510 Generated table #322@1: 1002 keys, 2133064 bytes
+2026/04/15-17:27:02.215 510 Generated table #323@1: 1241 keys, 2143303 bytes
+2026/04/15-17:27:02.233 510 Generated table #324@1: 1348 keys, 2144546 bytes
+2026/04/15-17:27:02.251 510 Generated table #325@1: 1921 keys, 2152446 bytes
+2026/04/15-17:27:02.303 510 Generated table #326@1: 24729 keys, 2259137 bytes
+2026/04/15-17:27:02.345 510 Generated table #327@1: 23441 keys, 2260911 bytes
+2026/04/15-17:27:02.381 510 Generated table #328@1: 18853 keys, 2237182 bytes
+2026/04/15-17:27:02.383 510 Generated table #329@1: 116 keys, 134789 bytes
+2026/04/15-17:27:02.384 510 Compacted 1@1 + 10@2 files => 21996249 bytes
+2026/04/15-17:27:02.385 510 compacted to: files[ 0 0 16 0 0 0 0 ]
+2026/04/15-17:27:02.385 510 Delete type=2 #299
+2026/04/15-17:27:02.386 510 Delete type=2 #300
+2026/04/15-17:27:02.386 510 Delete type=2 #301
+2026/04/15-17:27:02.386 510 Delete type=2 #302
+2026/04/15-17:27:02.386 510 Delete type=2 #303
+2026/04/15-17:27:02.386 510 Delete type=2 #304
+2026/04/15-17:27:02.386 510 Delete type=2 #305
+2026/04/15-17:27:02.386 510 Delete type=2 #306
+2026/04/15-17:27:02.386 510 Delete type=2 #307
+2026/04/15-17:27:02.386 510 Delete type=2 #308
+2026/04/15-17:27:02.386 510 Delete type=2 #309
+2026/04/15-17:27:02.386 510 Delete type=2 #310
+2026/04/15-17:27:02.386 510 Delete type=2 #311
+2026/04/15-17:27:02.386 510 Delete type=2 #314
+2026/04/15-17:27:02.387 510 Delete type=2 #315
+2026/04/15-17:27:08.248 4ddc Level-0 table #331: started
+2026/04/15-17:27:08.267 4ddc Level-0 table #331: 1049942 bytes OK
+2026/04/15-17:27:08.269 4ddc Delete type=0 #312
+2026/04/15-17:27:08.780 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:27:08.807 4ddc Generated table #332@0: 23310 keys, 350768 bytes
+2026/04/15-17:27:08.817 4ddc Generated table #333@0: 11252 keys, 277201 bytes
+2026/04/15-17:27:08.817 4ddc Compacted 1@0 + 0@1 files => 627969 bytes
+2026/04/15-17:27:08.818 4ddc compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/04/15-17:27:08.818 4ddc Delete type=2 #331
+2026/04/15-17:27:09.288 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:09.348 4ddc Generated table #334@1: 54417 keys, 2218458 bytes
+2026/04/15-17:27:09.386 4ddc Generated table #335@1: 23782 keys, 2174209 bytes
+2026/04/15-17:27:09.405 4ddc Generated table #336@1: 1138 keys, 2140043 bytes
+2026/04/15-17:27:09.419 4ddc Generated table #337@1: 984 keys, 2133745 bytes
+2026/04/15-17:27:09.433 4ddc Generated table #338@1: 1247 keys, 2143783 bytes
+2026/04/15-17:27:09.451 4ddc Generated table #339@1: 1350 keys, 2143048 bytes
+2026/04/15-17:27:09.472 4ddc Generated table #340@1: 1910 keys, 2144017 bytes
+2026/04/15-17:27:09.530 4ddc Generated table #341@1: 24038 keys, 2255160 bytes
+2026/04/15-17:27:09.587 4ddc Generated table #342@1: 23475 keys, 2256235 bytes
+2026/04/15-17:27:09.636 4ddc Generated table #343@1: 20114 keys, 2249206 bytes
+2026/04/15-17:27:09.640 4ddc Generated table #344@1: 58 keys, 108913 bytes
+2026/04/15-17:27:09.640 4ddc Compacted 1@1 + 10@2 files => 21966817 bytes
+2026/04/15-17:27:09.641 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:27:09.827 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:27:09.876 4ddc Generated table #345@1: 51474 keys, 2185941 bytes
+2026/04/15-17:27:09.940 4ddc Generated table #346@1: 103364 keys, 2253064 bytes
+2026/04/15-17:27:09.986 4ddc Generated table #347@1: 82583 keys, 1983174 bytes
+2026/04/15-17:27:09.986 4ddc Compacted 1@1 + 3@2 files => 6422179 bytes
+2026/04/15-17:27:09.987 4ddc compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-17:27:09.988 4ddc Delete type=2 #316
+2026/04/15-17:27:09.988 4ddc Delete type=2 #317
+2026/04/15-17:27:09.988 4ddc Delete type=2 #318
+2026/04/15-17:27:09.988 4ddc Delete type=2 #319
+2026/04/15-17:27:09.988 4ddc Delete type=2 #320
+2026/04/15-17:27:09.988 4ddc Delete type=2 #321
+2026/04/15-17:27:09.988 4ddc Delete type=2 #322
+2026/04/15-17:27:09.988 4ddc Delete type=2 #323
+2026/04/15-17:27:09.988 4ddc Delete type=2 #324
+2026/04/15-17:27:09.988 4ddc Delete type=2 #325
+2026/04/15-17:27:09.988 4ddc Delete type=2 #326
+2026/04/15-17:27:09.988 4ddc Delete type=2 #327
+2026/04/15-17:27:09.988 4ddc Delete type=2 #328
+2026/04/15-17:27:09.988 4ddc Delete type=2 #332
+2026/04/15-17:27:09.988 4ddc Delete type=2 #333
+2026/04/15-17:27:15.928 4ddc Level-0 table #349: started
+2026/04/15-17:27:15.953 4ddc Level-0 table #349: 1056203 bytes OK
+2026/04/15-17:27:15.954 4ddc Delete type=0 #330
+2026/04/15-17:27:15.957 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:27:15.978 4ddc Generated table #350@0: 22033 keys, 365965 bytes
+2026/04/15-17:27:15.988 4ddc Generated table #351@0: 11682 keys, 311457 bytes
+2026/04/15-17:27:15.988 4ddc Compacted 1@0 + 0@1 files => 677422 bytes
+2026/04/15-17:27:15.989 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:27:15.990 4ddc Delete type=2 #349
+2026/04/15-17:27:16.449 4ddc Compacting 1@1 + 3@2 files
+2026/04/15-17:27:16.495 4ddc Generated table #352@1: 47167 keys, 2179872 bytes
+2026/04/15-17:27:16.555 4ddc Generated table #353@1: 103380 keys, 2253192 bytes
+2026/04/15-17:27:16.610 4ddc Generated table #354@1: 96606 keys, 2245525 bytes
+2026/04/15-17:27:16.613 4ddc Generated table #355@1: 1949 keys, 103098 bytes
+2026/04/15-17:27:16.613 4ddc Compacted 1@1 + 3@2 files => 6781687 bytes
+2026/04/15-17:27:16.615 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-17:27:16.615 4ddc Delete type=2 #345
+2026/04/15-17:27:16.615 4ddc Delete type=2 #346
+2026/04/15-17:27:16.615 4ddc Delete type=2 #347
+2026/04/15-17:27:16.615 4ddc Delete type=2 #351
+2026/04/15-17:27:18.366 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:18.428 4ddc Generated table #356@1: 54093 keys, 2217612 bytes
+2026/04/15-17:27:18.461 4ddc Generated table #357@1: 26882 keys, 2179037 bytes
+2026/04/15-17:27:18.482 4ddc Generated table #358@1: 1141 keys, 2141375 bytes
+2026/04/15-17:27:18.497 4ddc Generated table #359@1: 972 keys, 2132383 bytes
+2026/04/15-17:27:18.519 4ddc Generated table #360@1: 1217 keys, 2140917 bytes
+2026/04/15-17:27:18.542 4ddc Generated table #361@1: 1377 keys, 2144959 bytes
+2026/04/15-17:27:18.565 4ddc Generated table #362@1: 1833 keys, 2144296 bytes
+2026/04/15-17:27:18.621 4ddc Generated table #363@1: 22350 keys, 2245285 bytes
+2026/04/15-17:27:18.674 4ddc Generated table #364@1: 23018 keys, 2254129 bytes
+2026/04/15-17:27:18.716 4ddc Generated table #365@1: 23184 keys, 2264389 bytes
+2026/04/15-17:27:18.720 4ddc Generated table #366@1: 85 keys, 211858 bytes
+2026/04/15-17:27:18.720 4ddc Compacted 1@1 + 10@2 files => 22076240 bytes
+2026/04/15-17:27:18.721 4ddc compacted to: files[ 0 0 19 0 0 0 0 ]
+2026/04/15-17:27:18.722 4ddc Delete type=2 #334
+2026/04/15-17:27:18.722 4ddc Delete type=2 #335
+2026/04/15-17:27:18.722 4ddc Delete type=2 #336
+2026/04/15-17:27:18.722 4ddc Delete type=2 #337
+2026/04/15-17:27:18.722 4ddc Delete type=2 #338
+2026/04/15-17:27:18.722 4ddc Delete type=2 #339
+2026/04/15-17:27:18.722 4ddc Delete type=2 #340
+2026/04/15-17:27:18.722 4ddc Delete type=2 #341
+2026/04/15-17:27:18.722 4ddc Delete type=2 #342
+2026/04/15-17:27:18.722 4ddc Delete type=2 #343
+2026/04/15-17:27:18.722 4ddc Delete type=2 #350
+2026/04/15-17:27:27.105 4ddc Level-0 table #368: started
+2026/04/15-17:27:27.134 4ddc Level-0 table #368: 1110631 bytes OK
+2026/04/15-17:27:27.136 4ddc Delete type=0 #348
+2026/04/15-17:27:28.127 510 Compacting 1@0 + 0@1 files
+2026/04/15-17:27:28.150 510 Generated table #369@0: 22297 keys, 415381 bytes
+2026/04/15-17:27:28.160 510 Generated table #370@0: 9936 keys, 282411 bytes
+2026/04/15-17:27:28.160 510 Compacted 1@0 + 0@1 files => 697792 bytes
+2026/04/15-17:27:28.161 510 compacted to: files[ 0 2 19 0 0 0 0 ]
+2026/04/15-17:27:28.168 510 Compacting 1@1 + 4@2 files
+2026/04/15-17:27:28.212 510 Generated table #371@1: 44351 keys, 2178360 bytes
+2026/04/15-17:27:28.270 510 Generated table #372@1: 103268 keys, 2253804 bytes
+2026/04/15-17:27:28.328 510 Generated table #373@1: 103318 keys, 2254429 bytes
+2026/04/15-17:27:28.338 510 Generated table #374@1: 8100 keys, 405062 bytes
+2026/04/15-17:27:28.338 510 Compacted 1@1 + 4@2 files => 7091655 bytes
+2026/04/15-17:27:28.339 510 compacted to: files[ 0 1 19 0 0 0 0 ]
+2026/04/15-17:27:28.340 510 Delete type=2 #352
+2026/04/15-17:27:28.340 510 Delete type=2 #353
+2026/04/15-17:27:28.340 510 Delete type=2 #354
+2026/04/15-17:27:28.340 510 Delete type=2 #355
+2026/04/15-17:27:28.340 510 Delete type=2 #368
+2026/04/15-17:27:28.340 510 Delete type=2 #370
+2026/04/15-17:27:28.544 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:28.607 4ddc Generated table #375@1: 53059 keys, 2218099 bytes
+2026/04/15-17:27:28.649 4ddc Generated table #376@1: 31346 keys, 2190264 bytes
+2026/04/15-17:27:28.663 4ddc Generated table #377@1: 1109 keys, 2139806 bytes
+2026/04/15-17:27:28.677 4ddc Generated table #378@1: 1024 keys, 2133249 bytes
+2026/04/15-17:27:28.697 4ddc Generated table #379@1: 1138 keys, 2140520 bytes
+2026/04/15-17:27:28.714 4ddc Generated table #380@1: 1428 keys, 2145292 bytes
+2026/04/15-17:27:28.736 4ddc Generated table #381@1: 1700 keys, 2141887 bytes
+2026/04/15-17:27:28.778 4ddc Generated table #382@1: 20207 keys, 2233213 bytes
+2026/04/15-17:27:28.835 4ddc Generated table #383@1: 24692 keys, 2258671 bytes
+2026/04/15-17:27:28.889 4ddc Generated table #384@1: 22064 keys, 2258200 bytes
+2026/04/15-17:27:28.898 4ddc Generated table #385@1: 2580 keys, 273749 bytes
+2026/04/15-17:27:28.898 4ddc Compacted 1@1 + 10@2 files => 22132950 bytes
+2026/04/15-17:27:28.899 4ddc compacted to: files[ 0 0 20 0 0 0 0 ]
+2026/04/15-17:27:28.900 4ddc Delete type=2 #356
+2026/04/15-17:27:28.900 4ddc Delete type=2 #357
+2026/04/15-17:27:28.900 4ddc Delete type=2 #358
+2026/04/15-17:27:28.900 4ddc Delete type=2 #359
+2026/04/15-17:27:28.900 4ddc Delete type=2 #360
+2026/04/15-17:27:28.900 4ddc Delete type=2 #361
+2026/04/15-17:27:28.900 4ddc Delete type=2 #362
+2026/04/15-17:27:28.900 4ddc Delete type=2 #363
+2026/04/15-17:27:28.901 4ddc Delete type=2 #364
+2026/04/15-17:27:28.901 4ddc Delete type=2 #365
+2026/04/15-17:27:28.901 4ddc Delete type=2 #369
+2026/04/15-17:27:40.000 4ddc Level-0 table #387: started
+2026/04/15-17:27:40.022 4ddc Level-0 table #387: 1074003 bytes OK
+2026/04/15-17:27:40.023 4ddc Delete type=0 #367
+2026/04/15-17:27:40.028 510 Compacting 1@0 + 0@1 files
+2026/04/15-17:27:40.049 510 Generated table #388@0: 22456 keys, 295959 bytes
+2026/04/15-17:27:40.061 510 Generated table #389@0: 11551 keys, 334754 bytes
+2026/04/15-17:27:40.061 510 Compacted 1@0 + 0@1 files => 630713 bytes
+2026/04/15-17:27:40.061 510 compacted to: files[ 0 2 20 0 0 0 0 ]
+2026/04/15-17:27:40.062 510 Delete type=2 #387
+2026/04/15-17:27:40.456 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:40.511 4ddc Generated table #390@1: 52640 keys, 2219638 bytes
+2026/04/15-17:27:40.553 4ddc Generated table #391@1: 29950 keys, 2183010 bytes
+2026/04/15-17:27:40.573 4ddc Generated table #392@1: 1098 keys, 2140967 bytes
+2026/04/15-17:27:40.593 4ddc Generated table #393@1: 1038 keys, 2139234 bytes
+2026/04/15-17:27:40.614 4ddc Generated table #394@1: 1115 keys, 2138757 bytes
+2026/04/15-17:27:40.637 4ddc Generated table #395@1: 1451 keys, 2148961 bytes
+2026/04/15-17:27:40.656 4ddc Generated table #396@1: 1697 keys, 2144023 bytes
+2026/04/15-17:27:40.696 4ddc Generated table #397@1: 20095 keys, 2231487 bytes
+2026/04/15-17:27:40.742 4ddc Generated table #398@1: 25016 keys, 2260468 bytes
+2026/04/15-17:27:40.796 4ddc Generated table #399@1: 22105 keys, 2257904 bytes
+2026/04/15-17:27:40.799 4ddc Generated table #400@1: 286 keys, 52246 bytes
+2026/04/15-17:27:40.799 4ddc Compacted 1@1 + 10@2 files => 21916695 bytes
+2026/04/15-17:27:40.800 4ddc compacted to: files[ 0 1 21 0 0 0 0 ]
+2026/04/15-17:27:40.801 4ddc Delete type=2 #375
+2026/04/15-17:27:40.801 4ddc Delete type=2 #376
+2026/04/15-17:27:40.801 4ddc Delete type=2 #377
+2026/04/15-17:27:40.801 4ddc Delete type=2 #378
+2026/04/15-17:27:40.801 4ddc Delete type=2 #379
+2026/04/15-17:27:40.801 4ddc Delete type=2 #380
+2026/04/15-17:27:40.801 4ddc Delete type=2 #381
+2026/04/15-17:27:40.801 4ddc Delete type=2 #382
+2026/04/15-17:27:40.801 4ddc Delete type=2 #383
+2026/04/15-17:27:40.801 4ddc Delete type=2 #384
+2026/04/15-17:27:40.801 4ddc Delete type=2 #388
+2026/04/15-17:27:41.058 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:41.088 4ddc Generated table #401@1: 4196 keys, 2136625 bytes
+2026/04/15-17:27:41.159 4ddc Generated table #402@1: 92696 keys, 2240033 bytes
+2026/04/15-17:27:41.241 4ddc Generated table #403@1: 103131 keys, 2252481 bytes
+2026/04/15-17:27:41.303 4ddc Generated table #404@1: 73546 keys, 1866961 bytes
+2026/04/15-17:27:41.303 4ddc Compacted 1@1 + 10@2 files => 8496100 bytes
+2026/04/15-17:27:41.304 4ddc compacted to: files[ 0 0 15 0 0 0 0 ]
+2026/04/15-17:27:41.985 4ddc Level-0 table #406: started
+2026/04/15-17:27:42.008 4ddc Level-0 table #406: 1176606 bytes OK
+2026/04/15-17:27:42.010 4ddc Delete type=2 #273
+2026/04/15-17:27:42.010 4ddc Delete type=2 #294
+2026/04/15-17:27:42.010 4ddc Delete type=2 #329
+2026/04/15-17:27:42.010 4ddc Delete type=2 #344
+2026/04/15-17:27:42.010 4ddc Delete type=2 #366
+2026/04/15-17:27:42.010 4ddc Delete type=2 #371
+2026/04/15-17:27:42.010 4ddc Delete type=2 #372
+2026/04/15-17:27:42.010 4ddc Delete type=2 #373
+2026/04/15-17:27:42.010 4ddc Delete type=2 #374
+2026/04/15-17:27:42.010 4ddc Delete type=2 #385
+2026/04/15-17:27:42.010 4ddc Delete type=0 #386
+2026/04/15-17:27:42.010 4ddc Delete type=2 #389
+2026/04/15-17:27:42.014 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:27:42.036 4ddc Generated table #407@0: 22395 keys, 817822 bytes
+2026/04/15-17:27:42.038 4ddc Generated table #408@0: 2030 keys, 47281 bytes
+2026/04/15-17:27:42.039 4ddc Compacted 1@0 + 0@1 files => 865103 bytes
+2026/04/15-17:27:42.040 4ddc compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/15-17:27:42.040 4ddc Delete type=2 #406
+2026/04/15-17:27:42.078 4ddc Compacting 1@1 + 9@2 files
+2026/04/15-17:27:42.120 4ddc Generated table #409@1: 46269 keys, 2210795 bytes
+2026/04/15-17:27:42.166 4ddc Generated table #410@1: 43256 keys, 2200903 bytes
+2026/04/15-17:27:42.184 4ddc Generated table #411@1: 946 keys, 2140283 bytes
+2026/04/15-17:27:42.206 4ddc Generated table #412@1: 1205 keys, 2141089 bytes
+2026/04/15-17:27:42.222 4ddc Generated table #413@1: 1003 keys, 2138787 bytes
+2026/04/15-17:27:42.244 4ddc Generated table #414@1: 1484 keys, 2146989 bytes
+2026/04/15-17:27:42.263 4ddc Generated table #415@1: 1573 keys, 2148799 bytes
+2026/04/15-17:27:42.306 4ddc Generated table #416@1: 16313 keys, 2206224 bytes
+2026/04/15-17:27:42.366 4ddc Generated table #417@1: 22058 keys, 2272076 bytes
+2026/04/15-17:27:42.380 4ddc Generated table #418@1: 7085 keys, 411312 bytes
+2026/04/15-17:27:42.380 4ddc Compacted 1@1 + 9@2 files => 20017257 bytes
+2026/04/15-17:27:42.380 4ddc compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/04/15-17:27:42.944 eac Level-0 table #420: started
+2026/04/15-17:27:42.960 eac Level-0 table #420: 1120276 bytes OK
+2026/04/15-17:27:42.962 eac Delete type=2 #390
+2026/04/15-17:27:42.962 eac Delete type=2 #391
+2026/04/15-17:27:42.962 eac Delete type=2 #392
+2026/04/15-17:27:42.962 eac Delete type=2 #393
+2026/04/15-17:27:42.962 eac Delete type=2 #394
+2026/04/15-17:27:42.962 eac Delete type=2 #395
+2026/04/15-17:27:42.962 eac Delete type=2 #396
+2026/04/15-17:27:42.962 eac Delete type=2 #397
+2026/04/15-17:27:42.962 eac Delete type=2 #398
+2026/04/15-17:27:42.962 eac Delete type=0 #405
+2026/04/15-17:27:42.962 eac Delete type=2 #407
+2026/04/15-17:27:42.997 4ddc Compacting 1@0 + 1@1 files
+2026/04/15-17:27:43.016 4ddc Generated table #421@0: 21811 keys, 617746 bytes
+2026/04/15-17:27:43.021 4ddc Generated table #422@0: 4409 keys, 108249 bytes
+2026/04/15-17:27:43.021 4ddc Compacted 1@0 + 1@1 files => 725995 bytes
+2026/04/15-17:27:43.022 4ddc compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/04/15-17:27:43.022 4ddc Delete type=2 #408
+2026/04/15-17:27:43.022 4ddc Delete type=2 #420
+2026/04/15-17:27:43.245 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:27:43.275 4ddc Generated table #423@1: 4196 keys, 2136622 bytes
+2026/04/15-17:27:43.342 4ddc Generated table #424@1: 91022 keys, 2237167 bytes
+2026/04/15-17:27:43.400 4ddc Generated table #425@1: 103038 keys, 2253363 bytes
+2026/04/15-17:27:43.451 4ddc Generated table #426@1: 79720 keys, 2002642 bytes
+2026/04/15-17:27:43.451 4ddc Compacted 1@1 + 4@2 files => 8629794 bytes
+2026/04/15-17:27:43.452 4ddc compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/04/15-17:27:43.452 4ddc Delete type=2 #401
+2026/04/15-17:27:43.452 4ddc Delete type=2 #402
+2026/04/15-17:27:43.452 4ddc Delete type=2 #403
+2026/04/15-17:27:43.452 4ddc Delete type=2 #404
+2026/04/15-17:27:43.452 4ddc Delete type=2 #422
+2026/04/15-17:27:44.586 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:27:44.637 4ddc Generated table #427@1: 49330 keys, 2214813 bytes
+2026/04/15-17:27:44.672 4ddc Generated table #428@1: 37721 keys, 2196557 bytes
+2026/04/15-17:27:44.685 4ddc Generated table #429@1: 979 keys, 2137941 bytes
+2026/04/15-17:27:44.698 4ddc Generated table #430@1: 1154 keys, 2140456 bytes
+2026/04/15-17:27:44.710 4ddc Generated table #431@1: 1030 keys, 2138836 bytes
+2026/04/15-17:27:44.725 4ddc Generated table #432@1: 1497 keys, 2149394 bytes
+2026/04/15-17:27:44.740 4ddc Generated table #433@1: 1607 keys, 2141241 bytes
+2026/04/15-17:27:44.770 4ddc Generated table #434@1: 17889 keys, 2217068 bytes
+2026/04/15-17:27:44.810 4ddc Generated table #435@1: 21329 keys, 2261933 bytes
+2026/04/15-17:27:44.819 4ddc Generated table #436@1: 7543 keys, 358837 bytes
+2026/04/15-17:27:44.819 4ddc Compacted 1@1 + 10@2 files => 19957076 bytes
+2026/04/15-17:27:44.820 4ddc compacted to: files[ 0 0 16 0 0 0 0 ]
+2026/04/15-17:27:44.821 4ddc Delete type=2 #409
+2026/04/15-17:27:44.821 4ddc Delete type=2 #410
+2026/04/15-17:27:44.822 4ddc Delete type=2 #411
+2026/04/15-17:27:44.822 4ddc Delete type=2 #412
+2026/04/15-17:27:44.822 4ddc Delete type=2 #413
+2026/04/15-17:27:44.822 4ddc Delete type=2 #414
+2026/04/15-17:27:44.822 4ddc Delete type=2 #415
+2026/04/15-17:27:44.822 4ddc Delete type=2 #416
+2026/04/15-17:27:44.822 4ddc Delete type=2 #417
+2026/04/15-17:27:44.822 4ddc Delete type=2 #418
+2026/04/15-17:27:44.822 4ddc Delete type=2 #421
+2026/04/15-17:27:55.253 4ddc Level-0 table #438: started
+2026/04/15-17:27:55.283 4ddc Level-0 table #438: 1044497 bytes OK
+2026/04/15-17:27:55.286 4ddc Delete type=0 #419
+2026/04/15-17:27:55.287 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:27:55.308 4ddc Generated table #439@0: 22659 keys, 207798 bytes
+2026/04/15-17:27:55.323 4ddc Generated table #440@0: 16508 keys, 436211 bytes
+2026/04/15-17:27:55.323 4ddc Compacted 1@0 + 0@1 files => 644009 bytes
+2026/04/15-17:27:55.325 4ddc compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/04/15-17:27:55.326 4ddc Delete type=2 #438
+2026/04/15-17:27:56.301 4ddc Compacting 1@1 + 4@2 files
+2026/04/15-17:27:56.337 4ddc Generated table #441@1: 4196 keys, 2136618 bytes
+2026/04/15-17:27:56.426 4ddc Generated table #442@1: 84902 keys, 2230633 bytes
+2026/04/15-17:27:56.498 4ddc Generated table #443@1: 103100 keys, 2254517 bytes
+2026/04/15-17:27:56.565 4ddc Generated table #444@1: 96970 keys, 2246440 bytes
+2026/04/15-17:27:56.571 4ddc Generated table #445@1: 5313 keys, 249302 bytes
+2026/04/15-17:27:56.571 4ddc Compacted 1@1 + 4@2 files => 9117510 bytes
+2026/04/15-17:27:56.572 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:27:56.573 4ddc Delete type=2 #423
+2026/04/15-17:27:56.573 4ddc Delete type=2 #424
+2026/04/15-17:27:56.573 4ddc Delete type=2 #425
+2026/04/15-17:27:56.573 4ddc Delete type=2 #426
+2026/04/15-17:27:56.573 4ddc Delete type=2 #440
+2026/04/15-17:28:02.526 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:28:02.580 4ddc Generated table #446@1: 50101 keys, 2217655 bytes
+2026/04/15-17:28:02.623 4ddc Generated table #447@1: 34514 keys, 2190698 bytes
+2026/04/15-17:28:02.643 4ddc Generated table #448@1: 1002 keys, 2138038 bytes
+2026/04/15-17:28:02.659 4ddc Generated table #449@1: 1121 keys, 2139360 bytes
+2026/04/15-17:28:02.675 4ddc Generated table #450@1: 1031 keys, 2136640 bytes
+2026/04/15-17:28:02.697 4ddc Generated table #451@1: 1500 keys, 2149348 bytes
+2026/04/15-17:28:02.714 4ddc Generated table #452@1: 1627 keys, 2143665 bytes
+2026/04/15-17:28:02.749 4ddc Generated table #453@1: 18350 keys, 2219771 bytes
+2026/04/15-17:28:02.788 4ddc Generated table #454@1: 22019 keys, 2260432 bytes
+2026/04/15-17:28:02.797 4ddc Generated table #455@1: 6453 keys, 314651 bytes
+2026/04/15-17:28:02.797 4ddc Compacted 1@1 + 10@2 files => 19910258 bytes
+2026/04/15-17:28:02.798 4ddc compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-17:28:02.798 4ddc Delete type=2 #427
+2026/04/15-17:28:02.798 4ddc Delete type=2 #428
+2026/04/15-17:28:02.798 4ddc Delete type=2 #429
+2026/04/15-17:28:02.798 4ddc Delete type=2 #430
+2026/04/15-17:28:02.798 4ddc Delete type=2 #431
+2026/04/15-17:28:02.798 4ddc Delete type=2 #432
+2026/04/15-17:28:02.799 4ddc Delete type=2 #433
+2026/04/15-17:28:02.799 4ddc Delete type=2 #434
+2026/04/15-17:28:02.799 4ddc Delete type=2 #435
+2026/04/15-17:28:02.799 4ddc Delete type=2 #436
+2026/04/15-17:28:02.799 4ddc Delete type=2 #439
+2026/04/15-17:28:05.871 4ddc Level-0 table #457: started
+2026/04/15-17:28:05.893 4ddc Level-0 table #457: 1115469 bytes OK
+2026/04/15-17:28:05.895 4ddc Delete type=0 #437
+2026/04/15-17:28:05.896 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:28:05.918 4ddc Generated table #458@0: 20700 keys, 515518 bytes
+2026/04/15-17:28:05.929 4ddc Generated table #459@0: 10560 keys, 267933 bytes
+2026/04/15-17:28:05.929 4ddc Compacted 1@0 + 0@1 files => 783451 bytes
+2026/04/15-17:28:05.930 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:28:05.931 4ddc Compacting 1@1 + 11@2 files
+2026/04/15-17:28:05.980 4ddc Generated table #460@1: 46024 keys, 2212776 bytes
+2026/04/15-17:28:06.025 4ddc Generated table #461@1: 41081 keys, 2198480 bytes
+2026/04/15-17:28:06.041 4ddc Generated table #462@1: 944 keys, 2137440 bytes
+2026/04/15-17:28:06.060 4ddc Generated table #463@1: 1203 keys, 2138459 bytes
+2026/04/15-17:28:06.077 4ddc Generated table #464@1: 1003 keys, 2134953 bytes
+2026/04/15-17:28:06.096 4ddc Generated table #465@1: 1487 keys, 2145769 bytes
+2026/04/15-17:28:06.113 4ddc Generated table #466@1: 1570 keys, 2142712 bytes
+2026/04/15-17:28:06.151 4ddc Generated table #467@1: 16428 keys, 2207468 bytes
+2026/04/15-17:28:06.207 4ddc Generated table #468@1: 21927 keys, 2275937 bytes
+2026/04/15-17:28:06.269 4ddc Generated table #469@1: 24492 keys, 2260057 bytes
+2026/04/15-17:28:06.269 4ddc Level-0 table #472: started
+2026/04/15-17:28:06.289 4ddc Level-0 table #472: 1156009 bytes OK
+2026/04/15-17:28:06.290 4ddc Delete type=0 #456
+2026/04/15-17:28:06.291 4ddc Delete type=2 #457
+2026/04/15-17:28:06.303 4ddc Generated table #471@1: 6370 keys, 517357 bytes
+2026/04/15-17:28:06.304 4ddc Compacted 1@1 + 11@2 files => 22371408 bytes
+2026/04/15-17:28:06.304 4ddc compacted to: files[ 1 1 17 0 0 0 0 ]
+2026/04/15-17:28:06.305 eac Compacting 1@0 + 0@1 files
+2026/04/15-17:28:06.322 eac Generated table #473@0: 19455 keys, 748382 bytes
+2026/04/15-17:28:06.322 eac Compacted 1@0 + 0@1 files => 748382 bytes
+2026/04/15-17:28:06.323 eac compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:28:06.324 eac Delete type=2 #399
+2026/04/15-17:28:06.324 eac Delete type=2 #446
+2026/04/15-17:28:06.324 eac Delete type=2 #447
+2026/04/15-17:28:06.324 eac Delete type=2 #448
+2026/04/15-17:28:06.324 eac Delete type=2 #449
+2026/04/15-17:28:06.324 eac Delete type=2 #450
+2026/04/15-17:28:06.324 eac Delete type=2 #451
+2026/04/15-17:28:06.324 eac Delete type=2 #452
+2026/04/15-17:28:06.325 eac Delete type=2 #453
+2026/04/15-17:28:06.325 eac Delete type=2 #454
+2026/04/15-17:28:06.325 eac Delete type=2 #455
+2026/04/15-17:28:06.325 eac Delete type=2 #458
+2026/04/15-17:28:06.325 eac Delete type=2 #472
+2026/04/15-17:28:07.688 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:28:07.751 4ddc Generated table #474@1: 47411 keys, 2214350 bytes
+2026/04/15-17:28:07.803 4ddc Generated table #475@1: 39842 keys, 2199309 bytes
+2026/04/15-17:28:07.820 4ddc Generated table #476@1: 941 keys, 2137994 bytes
+2026/04/15-17:28:07.838 4ddc Generated table #477@1: 1201 keys, 2142966 bytes
+2026/04/15-17:28:07.853 4ddc Generated table #478@1: 1009 keys, 2137467 bytes
+2026/04/15-17:28:07.870 4ddc Generated table #479@1: 1491 keys, 2145613 bytes
+2026/04/15-17:28:07.887 4ddc Generated table #480@1: 1581 keys, 2141505 bytes
+2026/04/15-17:28:07.923 4ddc Generated table #481@1: 16816 keys, 2210092 bytes
+2026/04/15-17:28:07.966 4ddc Generated table #482@1: 21513 keys, 2272701 bytes
+2026/04/15-17:28:08.013 4ddc Generated table #483@1: 24483 keys, 2221957 bytes
+2026/04/15-17:28:08.013 4ddc Compacted 1@1 + 10@2 files => 21823954 bytes
+2026/04/15-17:28:08.014 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:28:08.014 4ddc Delete type=2 #460
+2026/04/15-17:28:08.014 4ddc Delete type=2 #461
+2026/04/15-17:28:08.014 4ddc Delete type=2 #462
+2026/04/15-17:28:08.014 4ddc Delete type=2 #463
+2026/04/15-17:28:08.014 4ddc Delete type=2 #464
+2026/04/15-17:28:08.014 4ddc Delete type=2 #465
+2026/04/15-17:28:08.015 4ddc Delete type=2 #466
+2026/04/15-17:28:08.015 4ddc Delete type=2 #467
+2026/04/15-17:28:08.015 4ddc Delete type=2 #468
+2026/04/15-17:28:08.015 4ddc Delete type=2 #469
+2026/04/15-17:28:08.015 4ddc Delete type=2 #473
+2026/04/15-17:28:08.863 4ddc Compacting 1@1 + 5@2 files
+2026/04/15-17:28:08.890 4ddc Generated table #484@1: 4196 keys, 2136622 bytes
+2026/04/15-17:28:08.953 4ddc Generated table #485@1: 81372 keys, 2224520 bytes
+2026/04/15-17:28:09.025 4ddc Generated table #486@1: 103010 keys, 2254510 bytes
+2026/04/15-17:28:09.093 4ddc Generated table #487@1: 102947 keys, 2253560 bytes
+2026/04/15-17:28:09.106 4ddc Generated table #488@1: 13513 keys, 558052 bytes
+2026/04/15-17:28:09.106 4ddc Compacted 1@1 + 5@2 files => 9427264 bytes
+2026/04/15-17:28:09.107 4ddc compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-17:28:09.108 4ddc Delete type=2 #441
+2026/04/15-17:28:09.108 4ddc Delete type=2 #442
+2026/04/15-17:28:09.108 4ddc Delete type=2 #443
+2026/04/15-17:28:09.108 4ddc Delete type=2 #444
+2026/04/15-17:28:09.108 4ddc Delete type=2 #445
+2026/04/15-17:28:09.108 4ddc Delete type=2 #459
+2026/04/15-17:28:13.475 510 Level-0 table #490: started
+2026/04/15-17:28:13.494 510 Level-0 table #490: 993654 bytes OK
+2026/04/15-17:28:13.496 510 Delete type=0 #470
+2026/04/15-17:28:14.504 510 Compacting 1@0 + 0@1 files
+2026/04/15-17:28:14.524 510 Generated table #491@0: 23435 keys, 223179 bytes
+2026/04/15-17:28:14.536 510 Generated table #492@0: 15623 keys, 385139 bytes
+2026/04/15-17:28:14.536 510 Compacted 1@0 + 0@1 files => 608318 bytes
+2026/04/15-17:28:14.537 510 compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:28:14.549 4ddc Compacting 1@1 + 5@2 files
+2026/04/15-17:28:14.574 4ddc Generated table #493@1: 4196 keys, 2136622 bytes
+2026/04/15-17:28:14.625 4ddc Generated table #494@1: 75311 keys, 2216703 bytes
+2026/04/15-17:28:14.680 4ddc Generated table #495@1: 102808 keys, 2252355 bytes
+2026/04/15-17:28:14.745 4ddc Generated table #496@1: 103001 keys, 2253624 bytes
+2026/04/15-17:28:14.768 4ddc Generated table #497@1: 35343 keys, 1039366 bytes
+2026/04/15-17:28:14.769 4ddc Compacted 1@1 + 5@2 files => 9898670 bytes
+2026/04/15-17:28:14.769 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:28:14.770 4ddc Delete type=2 #484
+2026/04/15-17:28:14.770 4ddc Delete type=2 #485
+2026/04/15-17:28:14.770 4ddc Delete type=2 #486
+2026/04/15-17:28:14.770 4ddc Delete type=2 #487
+2026/04/15-17:28:14.770 4ddc Delete type=2 #488
+2026/04/15-17:28:14.770 4ddc Delete type=2 #490
+2026/04/15-17:28:14.770 4ddc Delete type=2 #492
+2026/04/15-17:28:26.304 510 Compacting 1@1 + 2@2 files
+2026/04/15-17:28:26.354 510 Generated table #498@1: 49732 keys, 2216201 bytes
+2026/04/15-17:28:26.387 510 Generated table #499@1: 34081 keys, 2064860 bytes
+2026/04/15-17:28:26.387 510 Compacted 1@1 + 2@2 files => 4281061 bytes
+2026/04/15-17:28:26.388 510 compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-17:28:26.388 510 Delete type=2 #474
+2026/04/15-17:28:26.388 510 Delete type=2 #475
+2026/04/15-17:28:26.388 510 Delete type=2 #491
+2026/04/15-17:28:28.423 4ddc Level-0 table #501: started
+2026/04/15-17:28:28.449 4ddc Level-0 table #501: 1247479 bytes OK
+2026/04/15-17:28:28.450 4ddc Delete type=0 #489
+2026/04/15-17:28:28.452 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:28:28.476 4ddc Generated table #502@0: 22905 keys, 424637 bytes
+2026/04/15-17:28:28.493 4ddc Generated table #503@0: 15908 keys, 426074 bytes
+2026/04/15-17:28:28.493 4ddc Compacted 1@0 + 0@1 files => 850711 bytes
+2026/04/15-17:28:28.494 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:28:28.494 4ddc Delete type=2 #501
+2026/04/15-17:28:28.497 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:28:28.556 4ddc Generated table #504@1: 46405 keys, 2211349 bytes
+2026/04/15-17:28:28.612 4ddc Generated table #505@1: 39463 keys, 2196081 bytes
+2026/04/15-17:28:28.634 4ddc Generated table #506@1: 944 keys, 2138031 bytes
+2026/04/15-17:28:28.653 4ddc Generated table #507@1: 1203 keys, 2142712 bytes
+2026/04/15-17:28:28.671 4ddc Generated table #508@1: 1007 keys, 2138629 bytes
+2026/04/15-17:28:28.693 4ddc Generated table #509@1: 1488 keys, 2146683 bytes
+2026/04/15-17:28:28.717 4ddc Generated table #510@1: 1580 keys, 2140996 bytes
+2026/04/15-17:28:28.764 4ddc Generated table #511@1: 16684 keys, 2209279 bytes
+2026/04/15-17:28:28.809 4ddc Generated table #512@1: 21652 keys, 2269592 bytes
+2026/04/15-17:28:28.852 4ddc Generated table #513@1: 24488 keys, 2240289 bytes
+2026/04/15-17:28:28.852 4ddc Compacted 1@1 + 10@2 files => 21833641 bytes
+2026/04/15-17:28:28.853 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:28:28.853 4ddc Delete type=2 #476
+2026/04/15-17:28:28.853 4ddc Delete type=2 #477
+2026/04/15-17:28:28.853 4ddc Delete type=2 #478
+2026/04/15-17:28:28.854 4ddc Delete type=2 #479
+2026/04/15-17:28:28.854 4ddc Delete type=2 #480
+2026/04/15-17:28:28.854 4ddc Delete type=2 #481
+2026/04/15-17:28:28.854 4ddc Delete type=2 #482
+2026/04/15-17:28:28.854 4ddc Delete type=2 #483
+2026/04/15-17:28:28.854 4ddc Delete type=2 #498
+2026/04/15-17:28:28.854 4ddc Delete type=2 #499
+2026/04/15-17:28:28.854 4ddc Delete type=2 #502
+2026/04/15-17:28:29.606 4ddc Compacting 1@1 + 7@2 files
+2026/04/15-17:28:29.640 4ddc Generated table #514@1: 10111 keys, 2162156 bytes
+2026/04/15-17:28:29.664 4ddc Level-0 table #517: started
+2026/04/15-17:28:29.681 4ddc Level-0 table #517: 1136672 bytes OK
+2026/04/15-17:28:29.682 4ddc Delete type=0 #500
+2026/04/15-17:28:29.699 4ddc Generated table #515@1: 44301 keys, 2176233 bytes
+2026/04/15-17:28:29.755 4ddc Generated table #518@1: 102556 keys, 2252151 bytes
+2026/04/15-17:28:29.810 4ddc Generated table #519@1: 102901 keys, 2252257 bytes
+2026/04/15-17:28:29.857 4ddc Generated table #520@1: 83351 keys, 2091691 bytes
+2026/04/15-17:28:29.857 4ddc Compacted 1@1 + 7@2 files => 10934488 bytes
+2026/04/15-17:28:29.858 4ddc compacted to: files[ 1 0 15 0 0 0 0 ]
+2026/04/15-17:28:29.859 4ddc Delete type=2 #400
+2026/04/15-17:28:29.859 4ddc Delete type=2 #471
+2026/04/15-17:28:29.859 4ddc Delete type=2 #493
+2026/04/15-17:28:29.859 4ddc Delete type=2 #494
+2026/04/15-17:28:29.859 4ddc Delete type=2 #495
+2026/04/15-17:28:29.859 4ddc Delete type=2 #496
+2026/04/15-17:28:29.859 4ddc Delete type=2 #497
+2026/04/15-17:28:29.859 4ddc Delete type=2 #503
+2026/04/15-17:28:30.691 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:28:30.713 4ddc Generated table #521@0: 18701 keys, 578712 bytes
+2026/04/15-17:28:30.717 4ddc Generated table #522@0: 2081 keys, 53363 bytes
+2026/04/15-17:28:30.717 4ddc Compacted 1@0 + 0@1 files => 632075 bytes
+2026/04/15-17:28:30.718 4ddc compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/15-17:28:30.718 4ddc Delete type=2 #517
+2026/04/15-17:28:30.733 510 Compacting 1@1 + 5@2 files
+2026/04/15-17:28:30.763 510 Generated table #523@1: 10111 keys, 2162157 bytes
+2026/04/15-17:28:30.800 510 Generated table #524@1: 43541 keys, 2175824 bytes
+2026/04/15-17:28:30.856 510 Generated table #525@1: 102573 keys, 2254446 bytes
+2026/04/15-17:28:30.911 510 Generated table #526@1: 102845 keys, 2254083 bytes
+2026/04/15-17:28:30.959 510 Generated table #527@1: 86229 keys, 2154778 bytes
+2026/04/15-17:28:30.959 510 Compacted 1@1 + 5@2 files => 11001288 bytes
+2026/04/15-17:28:30.960 510 compacted to: files[ 0 1 15 0 0 0 0 ]
+2026/04/15-17:28:30.961 510 Delete type=2 #514
+2026/04/15-17:28:30.961 510 Delete type=2 #515
+2026/04/15-17:28:30.961 510 Delete type=2 #518
+2026/04/15-17:28:30.961 510 Delete type=2 #519
+2026/04/15-17:28:30.961 510 Delete type=2 #520
+2026/04/15-17:28:30.961 510 Delete type=2 #522
+2026/04/15-17:28:34.004 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:28:34.063 4ddc Generated table #528@1: 49891 keys, 2217620 bytes
+2026/04/15-17:28:34.112 4ddc Generated table #529@1: 35077 keys, 2192017 bytes
+2026/04/15-17:28:34.127 4ddc Generated table #530@1: 971 keys, 2136915 bytes
+2026/04/15-17:28:34.145 4ddc Generated table #531@1: 1162 keys, 2141030 bytes
+2026/04/15-17:28:34.160 4ddc Generated table #532@1: 1025 keys, 2136237 bytes
+2026/04/15-17:28:34.180 4ddc Generated table #533@1: 1501 keys, 2146450 bytes
+2026/04/15-17:28:34.198 4ddc Generated table #534@1: 1606 keys, 2150657 bytes
+2026/04/15-17:28:34.231 4ddc Generated table #535@1: 17829 keys, 2215706 bytes
+2026/04/15-17:28:34.271 4ddc Generated table #536@1: 20866 keys, 2260488 bytes
+2026/04/15-17:28:34.311 4ddc Generated table #537@1: 24034 keys, 2129990 bytes
+2026/04/15-17:28:34.311 4ddc Compacted 1@1 + 10@2 files => 21727110 bytes
+2026/04/15-17:28:34.311 4ddc compacted to: files[ 0 0 15 0 0 0 0 ]
+2026/04/15-17:28:34.312 4ddc Delete type=2 #504
+2026/04/15-17:28:34.312 4ddc Delete type=2 #505
+2026/04/15-17:28:34.312 4ddc Delete type=2 #506
+2026/04/15-17:28:34.312 4ddc Delete type=2 #507
+2026/04/15-17:28:34.312 4ddc Delete type=2 #508
+2026/04/15-17:28:34.312 4ddc Delete type=2 #509
+2026/04/15-17:28:34.312 4ddc Delete type=2 #510
+2026/04/15-17:28:34.313 4ddc Delete type=2 #511
+2026/04/15-17:28:34.313 4ddc Delete type=2 #512
+2026/04/15-17:28:34.313 4ddc Delete type=2 #513
+2026/04/15-17:28:34.313 4ddc Delete type=2 #521
+2026/04/15-17:28:42.918 4ddc Level-0 table #539: started
+2026/04/15-17:28:43.497 4ddc Level-0 table #539: 1039024 bytes OK
+2026/04/15-17:28:43.629 4ddc Delete type=0 #516
+2026/04/15-17:28:44.011 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:28:44.226 4ddc Generated table #540@0: 23019 keys, 188828 bytes
+2026/04/15-17:28:44.259 4ddc Generated table #541@0: 17080 keys, 452856 bytes
+2026/04/15-17:28:44.259 4ddc Compacted 1@0 + 0@1 files => 641684 bytes
+2026/04/15-17:28:44.260 4ddc compacted to: files[ 0 2 15 0 0 0 0 ]
+2026/04/15-17:28:44.260 4ddc Delete type=2 #539
+2026/04/15-17:28:45.076 4ddc Compacting 1@1 + 5@2 files
+2026/04/15-17:28:45.181 4ddc Generated table #542@1: 10111 keys, 2162157 bytes
+2026/04/15-17:28:45.283 4ddc Generated table #543@1: 37386 keys, 2168346 bytes
+2026/04/15-17:28:45.410 4ddc Generated table #544@1: 102352 keys, 2252308 bytes
+2026/04/15-17:28:45.543 4ddc Generated table #545@1: 102969 keys, 2253621 bytes
+2026/04/15-17:28:45.675 4ddc Generated table #546@1: 102283 keys, 2251731 bytes
+2026/04/15-17:28:45.691 4ddc Generated table #547@1: 7276 keys, 415016 bytes
+2026/04/15-17:28:45.691 4ddc Compacted 1@1 + 5@2 files => 11503179 bytes
+2026/04/15-17:28:45.692 4ddc compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/04/15-17:28:45.692 4ddc Delete type=2 #523
+2026/04/15-17:28:45.692 4ddc Delete type=2 #524
+2026/04/15-17:28:45.692 4ddc Delete type=2 #525
+2026/04/15-17:28:45.693 4ddc Delete type=2 #526
+2026/04/15-17:28:45.693 4ddc Delete type=2 #527
+2026/04/15-17:28:45.693 4ddc Delete type=2 #541
+2026/04/15-17:28:55.943 4ddc Level-0 table #549: started
+2026/04/15-17:28:55.997 4ddc Level-0 table #549: 1024844 bytes OK
+2026/04/15-17:28:55.998 4ddc Delete type=0 #538
+2026/04/15-17:28:56.002 510 Compacting 1@0 + 1@1 files
+2026/04/15-17:28:56.037 510 Generated table #550@0: 43538 keys, 356986 bytes
+2026/04/15-17:28:56.065 510 Generated table #551@0: 18552 keys, 465336 bytes
+2026/04/15-17:28:56.065 510 Compacted 1@0 + 1@1 files => 822322 bytes
+2026/04/15-17:28:56.066 510 compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/04/15-17:28:56.067 510 Delete type=2 #540
+2026/04/15-17:28:56.067 510 Delete type=2 #549
+2026/04/15-17:28:57.030 4ddc Compacting 1@1 + 5@2 files
+2026/04/15-17:28:57.131 4ddc Generated table #552@1: 10111 keys, 2162158 bytes
+2026/04/15-17:28:57.231 4ddc Generated table #553@1: 31363 keys, 2160424 bytes
+2026/04/15-17:28:57.362 4ddc Generated table #554@1: 102630 keys, 2253933 bytes
+2026/04/15-17:28:57.504 4ddc Generated table #555@1: 103406 keys, 2255270 bytes
+2026/04/15-17:28:57.638 4ddc Generated table #556@1: 103248 keys, 2255029 bytes
+2026/04/15-17:28:57.671 4ddc Generated table #557@1: 22893 keys, 514932 bytes
+2026/04/15-17:28:57.671 4ddc Compacted 1@1 + 5@2 files => 11601746 bytes
+2026/04/15-17:28:57.672 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:28:57.673 4ddc Delete type=2 #542
+2026/04/15-17:28:57.673 4ddc Delete type=2 #543
+2026/04/15-17:28:57.673 4ddc Delete type=2 #544
+2026/04/15-17:28:57.673 4ddc Delete type=2 #545
+2026/04/15-17:28:57.673 4ddc Delete type=2 #546
+2026/04/15-17:28:57.673 4ddc Delete type=2 #551
+2026/04/15-17:29:02.780 4ddc Level-0 table #559: started
+2026/04/15-17:29:02.831 4ddc Level-0 table #559: 1035059 bytes OK
+2026/04/15-17:29:02.840 4ddc Delete type=0 #548
+2026/04/15-17:29:02.848 4ddc Compacting 1@0 + 1@1 files
+2026/04/15-17:29:02.899 4ddc Generated table #560@0: 64135 keys, 524718 bytes
+2026/04/15-17:29:02.930 4ddc Generated table #561@0: 19074 keys, 484487 bytes
+2026/04/15-17:29:02.930 4ddc Compacted 1@0 + 1@1 files => 1009205 bytes
+2026/04/15-17:29:02.931 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:29:02.931 4ddc Delete type=2 #550
+2026/04/15-17:29:02.931 4ddc Delete type=2 #559
+2026/04/15-17:29:02.954 4ddc Compacting 1@1 + 6@2 files
+2026/04/15-17:29:03.054 4ddc Generated table #562@1: 10111 keys, 2162157 bytes
+2026/04/15-17:29:03.154 4ddc Generated table #563@1: 24314 keys, 2152345 bytes
+2026/04/15-17:29:03.291 4ddc Generated table #564@1: 103019 keys, 2253173 bytes
+2026/04/15-17:29:03.424 4ddc Generated table #565@1: 103756 keys, 2253097 bytes
+2026/04/15-17:29:03.558 4ddc Generated table #566@1: 103656 keys, 2254056 bytes
+2026/04/15-17:29:03.619 4ddc Generated table #567@1: 47867 keys, 1055538 bytes
+2026/04/15-17:29:03.620 4ddc Compacted 1@1 + 6@2 files => 12130366 bytes
+2026/04/15-17:29:03.621 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:29:03.621 4ddc Delete type=2 #552
+2026/04/15-17:29:03.621 4ddc Delete type=2 #553
+2026/04/15-17:29:03.621 4ddc Delete type=2 #554
+2026/04/15-17:29:03.621 4ddc Delete type=2 #555
+2026/04/15-17:29:03.621 4ddc Delete type=2 #556
+2026/04/15-17:29:03.622 4ddc Delete type=2 #557
+2026/04/15-17:29:03.622 4ddc Delete type=2 #561
+2026/04/15-17:29:06.661 510 Level-0 table #569: started
+2026/04/15-17:29:06.719 510 Level-0 table #569: 1053292 bytes OK
+2026/04/15-17:29:06.721 510 Delete type=0 #558
+2026/04/15-17:29:06.727 4ddc Compacting 1@0 + 1@1 files
+2026/04/15-17:29:06.800 4ddc Generated table #570@0: 84821 keys, 697590 bytes
+2026/04/15-17:29:06.829 4ddc Generated table #571@0: 19555 keys, 510710 bytes
+2026/04/15-17:29:06.829 4ddc Compacted 1@0 + 1@1 files => 1208300 bytes
+2026/04/15-17:29:06.837 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:29:06.838 4ddc Delete type=2 #560
+2026/04/15-17:29:06.838 4ddc Delete type=2 #569
+2026/04/15-17:29:07.764 4ddc Compacting 1@1 + 6@2 files
+2026/04/15-17:29:07.864 4ddc Generated table #572@1: 10111 keys, 2162157 bytes
+2026/04/15-17:29:07.963 4ddc Generated table #573@1: 15592 keys, 2139376 bytes
+2026/04/15-17:29:08.093 4ddc Generated table #574@1: 103838 keys, 2255294 bytes
+2026/04/15-17:29:08.224 4ddc Generated table #575@1: 104025 keys, 2253461 bytes
+2026/04/15-17:29:08.359 4ddc Generated table #576@1: 104136 keys, 2254938 bytes
+2026/04/15-17:29:08.455 4ddc Generated table #577@1: 74574 keys, 1627052 bytes
+2026/04/15-17:29:08.456 4ddc Compacted 1@1 + 6@2 files => 12692278 bytes
+2026/04/15-17:29:08.463 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:29:08.463 4ddc Delete type=2 #562
+2026/04/15-17:29:08.463 4ddc Delete type=2 #563
+2026/04/15-17:29:08.463 4ddc Delete type=2 #564
+2026/04/15-17:29:08.464 4ddc Delete type=2 #565
+2026/04/15-17:29:08.464 4ddc Delete type=2 #566
+2026/04/15-17:29:08.464 4ddc Delete type=2 #567
+2026/04/15-17:29:08.464 4ddc Delete type=2 #571
+2026/04/15-17:29:10.102 4ddc Compacting 1@1 + 2@2 files
+2026/04/15-17:29:10.243 4ddc Generated table #578@1: 49792 keys, 2217638 bytes
+2026/04/15-17:29:10.359 4ddc Generated table #579@1: 33052 keys, 2160913 bytes
+2026/04/15-17:29:10.359 4ddc Compacted 1@1 + 2@2 files => 4378551 bytes
+2026/04/15-17:29:10.360 4ddc compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-17:29:13.586 eac Level-0 table #581: started
+2026/04/15-17:29:13.641 eac Level-0 table #581: 1175916 bytes OK
+2026/04/15-17:29:13.644 eac Delete type=2 #528
+2026/04/15-17:29:13.644 eac Delete type=2 #529
+2026/04/15-17:29:13.644 eac Delete type=0 #568
+2026/04/15-17:29:13.644 eac Delete type=2 #570
+2026/04/15-17:29:14.194 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-17:29:14.224 4ddc Generated table #582@0: 23552 keys, 367780 bytes
+2026/04/15-17:29:14.253 4ddc Generated table #583@0: 16519 keys, 450254 bytes
+2026/04/15-17:29:14.253 4ddc Compacted 1@0 + 0@1 files => 818034 bytes
+2026/04/15-17:29:14.254 4ddc compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:29:14.269 4ddc Compacting 1@1 + 6@2 files
+2026/04/15-17:29:14.365 4ddc Generated table #584@1: 10111 keys, 2162157 bytes
+2026/04/15-17:29:14.473 4ddc Generated table #585@1: 8601 keys, 2130588 bytes
+2026/04/15-17:29:14.640 4ddc Generated table #586@1: 104423 keys, 2256643 bytes
+2026/04/15-17:29:14.826 4ddc Generated table #587@1: 104328 keys, 2255138 bytes
+2026/04/15-17:29:14.988 4ddc Generated table #588@1: 104351 keys, 2253827 bytes
+2026/04/15-17:29:15.142 4ddc Generated table #589@1: 96979 keys, 2105590 bytes
+2026/04/15-17:29:15.142 4ddc Compacted 1@1 + 6@2 files => 13163943 bytes
+2026/04/15-17:29:15.143 4ddc compacted to: files[ 0 1 17 0 0 0 0 ]
+2026/04/15-17:29:15.144 4ddc Delete type=2 #572
+2026/04/15-17:29:15.144 4ddc Delete type=2 #573
+2026/04/15-17:29:15.144 4ddc Delete type=2 #574
+2026/04/15-17:29:15.144 4ddc Delete type=2 #575
+2026/04/15-17:29:15.144 4ddc Delete type=2 #576
+2026/04/15-17:29:15.144 4ddc Delete type=2 #577
+2026/04/15-17:29:15.144 4ddc Delete type=2 #581
+2026/04/15-17:29:15.144 4ddc Delete type=2 #583
+2026/04/15-17:29:18.044 eac Level-0 table #591: started
+2026/04/15-17:29:18.112 eac Level-0 table #591: 1087841 bytes OK
+2026/04/15-17:29:18.126 eac Delete type=0 #580
+2026/04/15-17:29:18.127 5370 Compacting 1@0 + 1@1 files
+2026/04/15-17:29:18.180 5370 Generated table #592@0: 43972 keys, 444469 bytes
+2026/04/15-17:29:18.223 5370 Generated table #593@0: 19353 keys, 539501 bytes
+2026/04/15-17:29:18.223 5370 Compacted 1@0 + 1@1 files => 983970 bytes
+2026/04/15-17:29:18.224 5370 compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/04/15-17:29:18.225 5370 Delete type=2 #582
+2026/04/15-17:29:18.225 5370 Delete type=2 #591
+2026/04/15-17:29:19.174 4ddc Compacting 1@1 + 6@2 files
+2026/04/15-17:29:19.919 4ddc Generated table #594@1: 10111 keys, 2162157 bytes
+2026/04/15-17:29:20.557 4ddc Generated table #595@1: 2902 keys, 2129831 bytes
+2026/04/15-17:29:21.283 4ddc Generated table #596@1: 102074 keys, 2252211 bytes
+2026/04/15-17:29:22.042 4ddc Generated table #597@1: 103468 keys, 2253348 bytes
+2026/04/15-17:29:22.731 4ddc Generated table #598@1: 103678 keys, 2254627 bytes
+2026/04/15-17:29:23.769 4ddc Generated table #599@1: 103686 keys, 2254079 bytes
+2026/04/15-17:29:24.190 4ddc Generated table #600@1: 22225 keys, 495455 bytes
+2026/04/15-17:29:24.190 4ddc Compacted 1@1 + 6@2 files => 13801708 bytes
+2026/04/15-17:29:24.447 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-17:29:24.447 4ddc Delete type=2 #584
+2026/04/15-17:29:24.448 4ddc Delete type=2 #585
+2026/04/15-17:29:24.448 4ddc Delete type=2 #586
+2026/04/15-17:29:24.448 4ddc Delete type=2 #587
+2026/04/15-17:29:24.448 4ddc Delete type=2 #588
+2026/04/15-17:29:24.448 4ddc Delete type=2 #589
+2026/04/15-17:29:24.448 4ddc Delete type=2 #593
+2026/04/15-17:29:25.924 4ddc Level-0 table #602: started
+2026/04/15-17:29:25.987 4ddc Level-0 table #602: 1093122 bytes OK
+2026/04/15-17:29:25.989 4ddc Delete type=0 #590
+2026/04/15-17:29:25.995 4ddc Compacting 1@0 + 1@1 files
+2026/04/15-17:29:26.068 4ddc Generated table #603@0: 64462 keys, 608320 bytes
+2026/04/15-17:29:26.107 4ddc Generated table #604@0: 18791 keys, 540840 bytes
+2026/04/15-17:29:26.108 4ddc Compacted 1@0 + 1@1 files => 1149160 bytes
+2026/04/15-17:29:26.131 4ddc compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/04/15-17:29:26.132 4ddc Delete type=2 #592
+2026/04/15-17:29:26.132 4ddc Delete type=2 #602
+2026/04/15-17:29:27.122 4ddc Compacting 1@1 + 7@2 files
+2026/04/15-17:29:27.266 4ddc Generated table #605@1: 10111 keys, 2162160 bytes
+2026/04/15-17:29:27.384 4ddc Generated table #606@1: 2902 keys, 2129831 bytes
+2026/04/15-17:29:27.551 4ddc Generated table #607@1: 93907 keys, 2241344 bytes
+2026/04/15-17:29:27.712 4ddc Generated table #608@1: 102558 keys, 2253203 bytes
+2026/04/15-17:29:27.879 4ddc Generated table #609@1: 102754 keys, 2252327 bytes
+2026/04/15-17:29:28.047 4ddc Generated table #610@1: 102815 keys, 2254030 bytes
+2026/04/15-17:29:28.196 4ddc Generated table #611@1: 51886 keys, 1153683 bytes
+2026/04/15-17:29:28.196 4ddc Compacted 1@1 + 7@2 files => 14446578 bytes
+2026/04/15-17:29:28.197 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-17:29:28.198 4ddc Delete type=2 #594
+2026/04/15-17:29:28.198 4ddc Delete type=2 #595
+2026/04/15-17:29:28.198 4ddc Delete type=2 #596
+2026/04/15-17:29:28.198 4ddc Delete type=2 #597
+2026/04/15-17:29:28.198 4ddc Delete type=2 #598
+2026/04/15-17:29:28.198 4ddc Delete type=2 #599
+2026/04/15-17:29:28.198 4ddc Delete type=2 #600
+2026/04/15-17:29:28.198 4ddc Delete type=2 #604
+2026/04/15-17:29:37.511 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-17:29:38.058 4ddc Generated table #612@1: 49678 keys, 2217468 bytes
+2026/04/15-17:29:38.243 4ddc Generated table #613@1: 31596 keys, 2185924 bytes
+2026/04/15-17:29:38.382 4ddc Generated table #614@1: 991 keys, 2136645 bytes
+2026/04/15-17:29:38.540 4ddc Generated table #615@1: 1129 keys, 2137125 bytes
+2026/04/15-17:29:38.667 4ddc Generated table #616@1: 1034 keys, 2138665 bytes
+2026/04/15-17:29:38.798 4ddc Generated table #617@1: 1497 keys, 2147078 bytes
+2026/04/15-17:29:38.925 4ddc Generated table #618@1: 1618 keys, 2142416 bytes
+2026/04/15-17:29:39.203 4ddc Generated table #619@1: 18186 keys, 2219038 bytes
+2026/04/15-17:29:39.494 4ddc Generated table #620@1: 21502 keys, 2259653 bytes
+2026/04/15-17:29:39.644 4ddc Generated table #621@1: 23008 keys, 2088694 bytes
+2026/04/15-17:29:39.645 4ddc Compacted 1@1 + 10@2 files => 21672706 bytes
+2026/04/15-17:29:39.646 4ddc compacted to: files[ 0 0 18 0 0 0 0 ]
+2026/04/15-17:29:39.646 4ddc Delete type=2 #530
+2026/04/15-17:29:39.646 4ddc Delete type=2 #531
+2026/04/15-17:29:39.646 4ddc Delete type=2 #532
+2026/04/15-17:29:39.646 4ddc Delete type=2 #533
+2026/04/15-17:29:39.646 4ddc Delete type=2 #534
+2026/04/15-17:29:39.647 4ddc Delete type=2 #535
+2026/04/15-17:29:39.647 4ddc Delete type=2 #536
+2026/04/15-17:29:39.647 4ddc Delete type=2 #537
+2026/04/15-17:29:39.647 4ddc Delete type=2 #578
+2026/04/15-17:29:39.647 4ddc Delete type=2 #579
+2026/04/15-17:29:39.647 4ddc Delete type=2 #603
+2026/04/15-17:57:14.561 4ddc Level-0 table #623: started
+2026/04/15-17:57:14.588 4ddc Level-0 table #623: 1184192 bytes OK
+2026/04/15-17:57:14.591 4ddc Delete type=0 #601
+2026/04/15-18:01:07.736 4ddc Compacting 1@0 + 0@1 files
+2026/04/15-18:01:07.755 4ddc Generated table #624@0: 16694 keys, 382883 bytes
+2026/04/15-18:01:07.761 4ddc Generated table #625@0: 7197 keys, 185659 bytes
+2026/04/15-18:01:07.761 4ddc Compacted 1@0 + 0@1 files => 568542 bytes
+2026/04/15-18:01:07.762 4ddc compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/04/15-18:01:07.763 4ddc Delete type=2 #623
+2026/04/15-18:01:56.379 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-18:01:56.440 4ddc Generated table #626@1: 47642 keys, 2213755 bytes
+2026/04/15-18:01:56.489 4ddc Generated table #627@1: 33149 keys, 2188183 bytes
+2026/04/15-18:01:56.504 4ddc Generated table #628@1: 961 keys, 2137796 bytes
+2026/04/15-18:01:56.519 4ddc Generated table #629@1: 1171 keys, 2139254 bytes
+2026/04/15-18:01:56.535 4ddc Generated table #630@1: 1023 keys, 2136034 bytes
+2026/04/15-18:01:56.553 4ddc Generated table #631@1: 1503 keys, 2150419 bytes
+2026/04/15-18:01:56.574 4ddc Generated table #632@1: 1599 keys, 2143557 bytes
+2026/04/15-18:01:56.614 4ddc Generated table #633@1: 17648 keys, 2215136 bytes
+2026/04/15-18:01:56.669 4ddc Generated table #634@1: 20648 keys, 2262904 bytes
+2026/04/15-18:01:56.719 4ddc Generated table #635@1: 24475 keys, 2153489 bytes
+2026/04/15-18:01:56.719 4ddc Compacted 1@1 + 10@2 files => 21740527 bytes
+2026/04/15-18:01:56.721 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-18:01:56.721 4ddc Delete type=2 #612
+2026/04/15-18:01:56.721 4ddc Delete type=2 #613
+2026/04/15-18:01:56.721 4ddc Delete type=2 #614
+2026/04/15-18:01:56.722 4ddc Delete type=2 #615
+2026/04/15-18:01:56.722 4ddc Delete type=2 #616
+2026/04/15-18:01:56.722 4ddc Delete type=2 #617
+2026/04/15-18:01:56.722 4ddc Delete type=2 #618
+2026/04/15-18:01:56.723 4ddc Delete type=2 #619
+2026/04/15-18:01:56.723 4ddc Delete type=2 #620
+2026/04/15-18:01:56.723 4ddc Delete type=2 #621
+2026/04/15-18:01:56.723 4ddc Delete type=2 #624
+2026/04/15-18:05:58.035 4ddc Level-0 table #637: started
+2026/04/15-18:05:58.069 4ddc Level-0 table #637: 1140363 bytes OK
+2026/04/15-18:05:58.071 4ddc Delete type=0 #622
+2026/04/15-18:07:04.916 4ddc Compacting 1@0 + 1@1 files
+2026/04/15-18:07:04.954 4ddc Generated table #638@0: 12512 keys, 405452 bytes
+2026/04/15-18:07:04.965 4ddc Generated table #639@0: 7199 keys, 185729 bytes
+2026/04/15-18:07:04.965 4ddc Compacted 1@0 + 1@1 files => 591181 bytes
+2026/04/15-18:07:04.966 4ddc compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/04/15-18:07:04.967 4ddc Delete type=2 #625
+2026/04/15-18:07:04.967 4ddc Delete type=2 #637
+2026/04/15-18:08:33.329 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-18:08:35.418 4ddc Generated table #640@1: 47595 keys, 2213311 bytes
+2026/04/15-18:08:37.814 4ddc Generated table #641@1: 33213 keys, 2189040 bytes
+2026/04/15-18:08:40.244 4ddc Generated table #642@1: 956 keys, 2137446 bytes
+2026/04/15-18:08:40.724 4ddc Generated table #643@1: 1177 keys, 2138228 bytes
+2026/04/15-18:08:40.862 4ddc Generated table #644@1: 1023 keys, 2137708 bytes
+2026/04/15-18:08:41.012 4ddc Generated table #645@1: 1503 keys, 2148191 bytes
+2026/04/15-18:08:41.171 4ddc Generated table #646@1: 1594 keys, 2142119 bytes
+2026/04/15-18:08:41.365 4ddc Generated table #647@1: 17573 keys, 2213762 bytes
+2026/04/15-18:08:41.578 4ddc Generated table #648@1: 20732 keys, 2262126 bytes
+2026/04/15-18:08:41.780 4ddc Generated table #649@1: 24483 keys, 2162086 bytes
+2026/04/15-18:08:41.780 4ddc Compacted 1@1 + 10@2 files => 21744017 bytes
+2026/04/15-18:08:41.781 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-18:08:41.782 4ddc Delete type=2 #626
+2026/04/15-18:08:41.782 4ddc Delete type=2 #627
+2026/04/15-18:08:41.782 4ddc Delete type=2 #628
+2026/04/15-18:08:41.782 4ddc Delete type=2 #629
+2026/04/15-18:08:41.782 4ddc Delete type=2 #630
+2026/04/15-18:08:41.783 4ddc Delete type=2 #631
+2026/04/15-18:08:41.783 4ddc Delete type=2 #632
+2026/04/15-18:08:41.783 4ddc Delete type=2 #633
+2026/04/15-18:08:41.783 4ddc Delete type=2 #634
+2026/04/15-18:08:41.784 4ddc Delete type=2 #635
+2026/04/15-18:08:41.784 4ddc Delete type=2 #638
+2026/04/15-18:16:11.034 eac Level-0 table #651: started
+2026/04/15-18:16:11.070 eac Level-0 table #651: 1162315 bytes OK
+2026/04/15-18:16:11.073 eac Delete type=0 #636
+2026/04/15-18:20:19.005 eac Compacting 1@0 + 1@1 files
+2026/04/15-18:20:19.087 eac Generated table #652@0: 13882 keys, 543892 bytes
+2026/04/15-18:20:19.106 eac Generated table #653@0: 7212 keys, 190822 bytes
+2026/04/15-18:20:19.106 eac Compacted 1@0 + 1@1 files => 734714 bytes
+2026/04/15-18:20:19.113 eac compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/04/15-18:20:19.114 eac Delete type=2 #639
+2026/04/15-18:20:19.114 eac Delete type=2 #651
+2026/04/15-18:27:17.938 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-18:27:18.055 4ddc Generated table #654@1: 46975 keys, 2213521 bytes
+2026/04/15-18:27:18.126 4ddc Generated table #655@1: 35254 keys, 2196369 bytes
+2026/04/15-18:27:18.149 4ddc Generated table #656@1: 942 keys, 2139536 bytes
+2026/04/15-18:27:18.173 4ddc Generated table #657@1: 1196 keys, 2140925 bytes
+2026/04/15-18:27:18.195 4ddc Generated table #658@1: 1012 keys, 2134846 bytes
+2026/04/15-18:27:18.224 4ddc Generated table #659@1: 1494 keys, 2148434 bytes
+2026/04/15-18:27:18.249 4ddc Generated table #660@1: 1579 keys, 2141967 bytes
+2026/04/15-18:27:18.307 4ddc Generated table #661@1: 16932 keys, 2210534 bytes
+2026/04/15-18:27:18.398 4ddc Generated table #662@1: 21431 keys, 2273806 bytes
+2026/04/15-18:27:18.485 4ddc Generated table #663@1: 24501 keys, 2217857 bytes
+2026/04/15-18:27:18.485 4ddc Compacted 1@1 + 10@2 files => 21817795 bytes
+2026/04/15-18:27:18.487 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-18:27:18.487 4ddc Delete type=2 #640
+2026/04/15-18:27:18.488 4ddc Delete type=2 #641
+2026/04/15-18:27:18.488 4ddc Delete type=2 #642
+2026/04/15-18:27:18.488 4ddc Delete type=2 #643
+2026/04/15-18:27:18.488 4ddc Delete type=2 #644
+2026/04/15-18:27:18.488 4ddc Delete type=2 #645
+2026/04/15-18:27:18.488 4ddc Delete type=2 #646
+2026/04/15-18:27:18.488 4ddc Delete type=2 #647
+2026/04/15-18:27:18.489 4ddc Delete type=2 #648
+2026/04/15-18:27:18.489 4ddc Delete type=2 #649
+2026/04/15-18:27:18.490 4ddc Delete type=2 #652
+2026/04/15-18:34:46.182 4ddc Level-0 table #665: started
+2026/04/15-18:34:46.221 4ddc Level-0 table #665: 1174945 bytes OK
+2026/04/15-18:34:46.224 4ddc Delete type=0 #650
+2026/04/15-18:35:21.214 eac Compacting 1@0 + 1@1 files
+2026/04/15-18:35:21.250 eac Generated table #666@0: 14536 keys, 438113 bytes
+2026/04/15-18:35:21.263 eac Generated table #667@0: 7222 keys, 199300 bytes
+2026/04/15-18:35:21.263 eac Compacted 1@0 + 1@1 files => 637413 bytes
+2026/04/15-18:35:21.264 eac compacted to: files[ 0 2 18 0 0 0 0 ]
+2026/04/15-18:35:21.264 eac Delete type=2 #653
+2026/04/15-18:35:21.265 eac Delete type=2 #665
+2026/04/15-18:40:06.873 4ddc Compacting 1@1 + 10@2 files
+2026/04/15-18:40:07.045 4ddc Generated table #668@1: 49683 keys, 2217813 bytes
+2026/04/15-18:40:07.166 4ddc Generated table #669@1: 31174 keys, 2185565 bytes
+2026/04/15-18:40:07.258 4ddc Generated table #670@1: 975 keys, 2141123 bytes
+2026/04/15-18:40:07.353 4ddc Generated table #671@1: 1149 keys, 2139010 bytes
+2026/04/15-18:40:07.447 4ddc Generated table #672@1: 1033 keys, 2137114 bytes
+2026/04/15-18:40:07.532 4ddc Generated table #673@1: 1497 keys, 2149781 bytes
+2026/04/15-18:40:07.621 4ddc Generated table #674@1: 1596 keys, 2141063 bytes
+2026/04/15-18:40:07.751 4ddc Generated table #675@1: 17850 keys, 2215592 bytes
+2026/04/15-18:40:07.910 4ddc Generated table #676@1: 20806 keys, 2261253 bytes
+2026/04/15-18:40:08.072 4ddc Generated table #677@1: 24150 keys, 2137802 bytes
+2026/04/15-18:40:08.072 4ddc Compacted 1@1 + 10@2 files => 21726116 bytes
+2026/04/15-18:40:08.073 4ddc compacted to: files[ 0 1 18 0 0 0 0 ]
+2026/04/15-18:40:08.074 4ddc Delete type=2 #654
+2026/04/15-18:40:08.074 4ddc Delete type=2 #655
+2026/04/15-18:40:08.075 4ddc Delete type=2 #656
+2026/04/15-18:40:08.075 4ddc Delete type=2 #657
+2026/04/15-18:40:08.075 4ddc Delete type=2 #658
+2026/04/15-18:40:08.075 4ddc Delete type=2 #659
+2026/04/15-18:40:08.075 4ddc Delete type=2 #660
+2026/04/15-18:40:08.075 4ddc Delete type=2 #661
+2026/04/15-18:40:08.076 4ddc Delete type=2 #662
+2026/04/15-18:40:08.076 4ddc Delete type=2 #663
+2026/04/15-18:40:08.076 4ddc Delete type=2 #666
+2026/04/15-18:49:24.769 4ddc Compacting 1@1 + 8@2 files
+2026/04/15-18:49:24.827 4ddc Generated table #678@1: 10068 keys, 2157087 bytes
+2026/04/15-18:49:24.864 4ddc Generated table #679@1: 2954 keys, 2122819 bytes
+2026/04/15-18:49:24.955 4ddc Generated table #680@1: 89128 keys, 2235595 bytes
+2026/04/15-18:49:25.075 4ddc Generated table #681@1: 102147 keys, 2253591 bytes
+2026/04/15-18:49:25.252 4ddc Generated table #682@1: 102516 keys, 2252353 bytes
+2026/04/15-18:49:25.374 4ddc Generated table #683@1: 102449 keys, 2252366 bytes
+2026/04/15-18:49:25.453 4ddc Generated table #684@1: 72129 keys, 1859327 bytes
+2026/04/15-18:49:25.453 4ddc Compacted 1@1 + 8@2 files => 15133138 bytes
+2026/04/15-18:49:25.454 4ddc compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/04/15-18:49:25.455 4ddc Delete type=2 #547
+2026/04/15-18:49:25.456 4ddc Delete type=2 #605
+2026/04/15-18:49:25.457 4ddc Delete type=2 #606
+2026/04/15-18:49:25.458 4ddc Delete type=2 #607
+2026/04/15-18:49:25.458 4ddc Delete type=2 #608
+2026/04/15-18:49:25.459 4ddc Delete type=2 #609
+2026/04/15-18:49:25.459 4ddc Delete type=2 #610
+2026/04/15-18:49:25.460 4ddc Delete type=2 #611
+2026/04/15-18:49:25.460 4ddc Delete type=2 #667
